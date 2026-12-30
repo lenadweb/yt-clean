@@ -1,34 +1,35 @@
-YouTube Clean combines a Shorts blocker, video filters and playback controls in a free, open source Chrome extension. Remove distractions from your feed, keep original titles and audio, and customize the video player for tutorials, lectures or everyday viewing.
+Take back control of YouTube on desktop. YouTube Clean turns YouTube into a fast, distraction-free player — hide Shorts, recommendations, comments, AI summaries, and watched videos, disable auto-dubbing and auto-translated titles, filter your feed by keyword or duration, and force H.264 playback from one clean browser side panel.
 
-Choose what to change:
-- Hide Shorts shelves and the Shorts menu entry. Direct links remain accessible.
-- Hide recommendations beside the video, comments, live chat and end screen cards.
-- Remove watched videos, mixes, playlists and members-only videos from view.
-- Filter by words in video titles or channel names, and by video duration. These filters do not apply to search results.
-- Show original titles and select the original audio track instead of auto-dubbing, when available.
-- Use smaller thumbnails, a compact layout and disable hover previews.
-- Adjust playback speed from 0.25x to 3x on regular video pages.
-- Hide sidebar items or open Subscriptions instead of Home when signed in.
+Whether you want to study without algorithmic rabbit holes, stop YouTube from auto-dubbing videos into another language, or reduce laptop CPU usage and battery drain, YouTube Clean gives you granular control over every part of the YouTube interface.
 
-Keyword blocker and channel-name filters
-Add words from video titles or channel names to hide matching cards. Use the duration filter to set a minimum or maximum video length. Live streams and cards without a readable duration remain visible. Keyword and duration filtering excludes search results; it does not block channel accounts or prevent opening direct links.
+HIDE SHORTS & DISTRACTIONS
 
-Original language instead of automatic translation
-Turn off auto-dubbing by selecting the original audio track when available. Restore original video titles instead of automatically translated titles. These options do not translate content or unlock audio tracks that the creator has not provided.
+• Remove YouTube Shorts Everywhere: Hide Shorts shelves on Home, in search results, on channels, and remove Shorts from the navigation menu. Direct links to Shorts still work whenever you need them.
+• Clean Watch Page & Recommendations: Hide recommended videos beside the player, comments, live chat, end-screen cards, merch & tickets, action buttons, like/dislike counters, and video descriptions.
+• Hide AI Clutter: Remove YouTube AI summaries, Gemini AI panels in descriptions, and the Ask button.
+• Clean Feeds & Navigation: Hide Explore, Trending, News, Mixes & Playlists, members-only videos, hover auto-previews, channel trailers, banners, sponsored cards, and individual sidebar menu items.
+• Open Subscriptions Instead of Home: Redirect the Home page and YouTube logo straight to your Subscriptions feed when signed in — or enable Endless Home Feed to keep scrolling past YouTube’s default feed limit.
 
-Clean search results, channel pages and descriptions
-Remove search AI summaries, related searches, channel cards and information panels. Hide channel banners and trailers, merchandise and tickets. In the video description, choose whether to show the AI summary, transcript, chapters, mentioned people or related videos. The controls change visibility and leave the creator’s content intact.
+STOP YOUTUBE AUTO-DUB & AUTO-TRANSLATED TITLES
 
-Compact feed, sidebar and infinite scroll
-Browse smaller thumbnails in Home, search and watch-page suggestions. Remove notifications, voice search, upload buttons, History or Watch later from navigation. Optional endless Home feed continues loading recommendations in the All tab when the feed reaches its end. You can also use Subscriptions as your starting page when signed in.
+• Play Original Audio Track: Automatically switches auto-dubbed videos back to the creator’s original audio track (while still letting you pick another track manually).
+• Show Original Video Titles: Restores the creator’s original title instead of YouTube’s auto-translated title, fetched directly from public youtube.com metadata with no third-party servers.
 
-Video speed controller and codec settings
-Fine-tune playback in 0.05x steps with the in-player slider. Force H.264 by blocking VP9 and AV1, or block 60 fps streams; available resolutions may decrease. The Enhanced Bitrate preference requires Premium and a compatible stream. Hiding the autoplay switch removes its button, rather than disabling next-video autoplay.
+SMART FEED FILTERS & WATCHED VIDEOS
 
-Click the extension icon to open the side panel. Start with the Balanced preset, then adjust each setting. Use the master switch or keyboard shortcut to turn your setup on or off. Works on the desktop website in Chrome.
+• Hide Watched Videos: Automatically hide videos you have already watched (starting at 34% progress) on Home, Subscriptions, channels, and recommendations.
+• Filter by Keywords & Channel Names: Hide videos whose title or channel name matches any word or phrase you add.
+• Filter by Video Duration: Set a minimum and/or maximum video length to skip clips that are too short or too long. Keyword and duration filters leave search results untouched.
 
-You can also hide sponsored cards and banners. Optional automatic ad skipping is experimental and does not guarantee ad-free playback.
+PLAYBACK SPEED, CODEC (H.264) & BITRATE CONTROLS
 
-No payment or account required. Settings stay in your browser, with no automatic usage tracking. If you send feedback, your message and extension version go to the developer via PostHog; browsing history and account details are not attached.
+• Smooth Playback Speed Slider: Adjust regular video speed from 0.25× to 3× directly in the player.
+• Force H.264 & Block 60 fps: Block VP9 and AV1 to force hardware-decoded H.264 (up to 1080p) and cap playback at 30 fps — reducing CPU load, fan noise, and battery drain on older or thin laptops.
+• Prefer Enhanced Bitrate & Bandwidth Boost: Prefer YouTube Premium Enhanced Bitrate and boost detected player bandwidth.
 
-Source code and support: https://github.com/lenadweb/yt-clean
+PRESETS, SHORTCUTS & PRIVACY
+
+• Ready-Made Presets: Start with Light, Balanced, or Maximum cleanup — or build your own Custom setup and reset anytime.
+• Instant Toggle: Click the toolbar icon to open the side panel, or press Ctrl+Shift+Y (Cmd+Shift+Y on Mac) to turn YouTube Clean on or off.
+• Honest Ad Handling: Hide sponsored feed cards and YouTube banners. Experimental auto-skip ads is available as a separate toggle (some ads may still play).
+• Private, Free & Open Source: All settings stay locally in your browser with no tracking. Source code and support: https://github.com/lenadweb/yt-clean

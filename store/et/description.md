@@ -1,34 +1,35 @@
-YouTube Clean ühendab Shortsi blokeerija, videofiltrid ja taasesituse juhtimise tasuta avatud lähtekoodiga laienduses. Taasta algsed pealkirjad ja heli, vähenda segajaid ning kohanda pleierit tundide, juhendite ja teiste videote jaoks.
+Võta kontroll YouTube'i üle arvutis tagasi. YouTube Clean muudab YouTube'i kiireks ja segajateta videomängijaks — peida Shorts, soovitused, kommentaarid, AI-kokkuvõtted ja vaadatud videod, keela automaatne dublaaž ja automaatselt tõlgitud pealkirjad, filtreeri oma voogu märksõnade või kestuse järgi ning sunni H.264-taasesitus peale ühest puhtast brauseri külgpaneelist.
 
-Mida saad muuta:
-- Peida Shortsi jaotised ja menüüvalik. Otselingid jäävad avatavaks.
-- Peida video kõrval olevad soovitused, kommentaarid, otsevestlus ja lõpuekraani kaardid.
-- Peida vaadatud videod, miksid, esitusloendid ja ainult kanali liikmetele mõeldud videod.
-- Filtreeri video pealkirja või kanali nime sõnade ja video pikkuse järgi. Need filtrid ei kehti otsingutulemustele.
-- Kuva algsed pealkirjad ja vali automaatse dublaaži asemel algne helirada, kui see on saadaval.
-- Kasuta väiksemaid pisipilte ja kompaktset paigutust ning lülita kursori all käivituvad eelvaated välja.
-- Määra kiirus tavalisel videolehel vahemikus 0.25x kuni 3x.
-- Peida külgmenüü valikuid või ava sisselogituna avalehe asemel Tellimused.
+Ükskõik kas soovid õppida ilma algoritmiliste segajateta, takistada YouTube'il videoid automaatselt teise keelde dubleerimast või vähendada sülearvuti protsessori koormust ja akukulu, annab YouTube Clean sulle täpse kontrolli kogu YouTube'i liidese üle.
 
-Märksõna-, kanalinime- ja pikkusefilter
-Lisa pealkirjade või kanalinimede sõnu vastavate kaartide peitmiseks. Määra minimaalne ja maksimaalne pikkus; otseülekanded ja loetamatu kestusega kaardid jäävad nähtavaks. Sõna- ja pikkusefiltrid ei kehti otsingutulemustele ega blokeeri kanalikontosid või otselinke.
+PEIDA SHORTS JA SEGAJAD
 
-Automaatse dublaaži ja pealkirjatõlke väljalülitamine
-Vali algne helirada, kui see on saadaval, ja taasta algsed pealkirjad automaattõlgete asemel. Valikud ei tõlgi sisu ega lisa puuduvaid heliradu.
+• Eemalda YouTube Shorts kõikjalt: Peida Shortsi riiulid avalehel, otsingutulemustes ja kanalitel ning eemalda Shorts navigeerimismenüüst. Otselingid Shortsi videotele töötavad endiselt alati, kui neid vajad.
+• Puhas vaatamisleht ja soovitused: Peida mängija kõrval olevad soovitatud videod, kommentaarid, otsevestlus, lõpukaardid, tooted ja piletid, tegevusnupud, meeldimiste loendurid ning videokirjeldused.
+• Peida AI-müra: Eemalda YouTube'i AI-kokkuvõtted, Gemini AI paneelid kirjeldustes ja nupp Küsi (Ask).
+• Puhtad vood ja navigeerimine: Peida Avasta, Populaarsed, Uudised, Miksid ja esitusloendid, ainult liikmetele mõeldud videod, hiirega üle liikumisel avanevad eelvaated, kanalitreilerid, bännerid, sponsoreeritud kaardid ja üksikud külgriba menüüelemendid.
+• Ava avalehe asemel Tellimused: Suuna avaleht ja YouTube'i logo sisselogituna otse oma Tellimuste voogu — või lülita sisse Lõputu avalehe voog, et kerida YouTube'i vaikepiirangust edasi.
 
-Otsingu, kanalilehtede ja kirjelduste puhastamine
-Peida otsingu AI-kokkuvõtted, seotud otsingud, kanalikaardid ja infopaneelid. Eemalda vaatest kanalibännerid ja treilerid, tooted ja piletid. Vali kirjelduses AI-kokkuvõtte, transkriptsiooni, peatükkide, mainitud inimeste ja seotud videote nähtavus. Autori sisu jääb puutumata.
+PEATA AUTOMAATNE DUBLAAŽ JA TÕLGITUD PEALKIRJAD
 
-Kompaktne voog, külgmenüü ja lõputu kerimine
-Vähenda pisipilte avalehel, otsingus ja pleieri kõrval. Peida menüüst märguanded, häälotsing, üleslaadimisnupp, Ajalugu või Vaata hiljem. Valikuline lõputu avalehevoog laadib soovitusi vahekaardil Kõik, kui loend lõpeb. Sisselogituna saad alustada Tellimustest.
+• Esita originaalheliriba: Lülitab automaatselt dubleeritud videod tagasi autori algsele heliribale (lubades sul endiselt käsitsi teise heliriba valida).
+• Kuva videote originaalpealkirju: Taastab autori algse pealkirja YouTube'i automaatselt tõlgitud pealkirja asemel, pärides selle otse avalikest youtube.com metaandmetest ilma kolmandate osapoolte serveriteta.
 
-Kiirus, H.264 ja kaadrisagedus
-Muuda kiirust pleieri liuguriga 0.05x sammudes. Sunni H.264, blokeerides VP9 ja AV1, või blokeeri 60 fps vood; saadaolevad eraldusvõimed võivad väheneda. Enhanced Bitrate nõuab Premiumi ja sobivat voogu. Automaatse esituse lüliti peitmine ei keela järgmise video automaatset käivitumist.
+NUTIKAD VOOFILTRID JA VAADATUD VIDEOD
 
-Külgpaneeli avamiseks klõpsa laienduse ikooni. Alusta tasakaalustatud eelseadistusest ja muuda iga valikut. Pealüliti või kiirklahv lülitab seadistuse sisse või välja. Töötab Chrome’is arvutile mõeldud veebisaidil.
+• Peida vaadatud videod: Peida automaatselt videod, mida oled juba vaadanud (alates 34% edenemisest) avalehel, Tellimustes, kanalitel ja soovitustes.
+• Filtreeri märksõnade ja kanalite nimede järgi: Peida videod, mille pealkiri või kanali nimi vastab sinu lisatud sõnale või fraasile.
+• Filtreeri video kestuse järgi: Määra minimaalne ja/või maksimaalne pikkus, et jätta liiga lühikesed või pikad klipid vahele. Märksõna- ja kestusfiltrid jätavad otsingutulemused puutumata.
 
-Saad peita ka sponsitud kaardid ja bännerid. Valikuline automaatne reklaamide vahelejätmine on katsetusjärgus ega taga reklaamivaba taasesitust.
+TAASESITUSKIIRUS, KODEK (H.264) JA BITIKIIRUS
 
-Makse ega kontot pole vaja. Seaded jäävad brauserisse, kasutust automaatselt ei jälgita. Kui saadad tagasisidet, jõuavad sinu sõnum ja laienduse versioon arendajani PostHogi kaudu. Sirvimisajalugu ega kontoandmeid ei lisata.
+• Sujuv taasesituskiiruse liugur: Reguleeri tavalise video kiirust vahemikus 0,25× kuni 3× otse mängijas.
+• Sunni H.264 ja blokeeri 60 fps: Blokeeri VP9 ja AV1, et sundida riistvaraliselt dekodeeritud H.264 (kuni 1080p) ja piirata taasesitus 30 kaadrini sekundis — vähendades vanemate või õhukeste sülearvutite protsessori koormust, ventilaatori müra ja akukulu.
+• Eelista täiustatud bitikiirust ja ribalaiuse võimendust: Eelista YouTube Premium Enhanced Bitrate kvaliteeti ja suurenda mängija tuvastatud ribalaiust.
 
-Lähtekood ja abi: https://github.com/lenadweb/yt-clean
+EELSEADED, KIIRKLAHVISTIK JA PRIVAATSUS
+
+• Valmis eelseaded: Alusta Kerge, Tasakaalustatud või Maksimaalse puhastusega — või loo oma kohandatud seadistus ja lähtesta igal ajal.
+• Kohene sisse/välja lülitamine: Klõpsa külgpaneeli avamiseks tööriistariba ikoonil või vajuta Ctrl+Shift+Y (Macis Cmd+Shift+Y), et YouTube Clean sisse või välja lülitada.
+• Aus reklaamide käsitlus: Peida sponsoreeritud vookaardid ja YouTube'i bännerid. Eksperimentaalne reklaamide automaatne vahelejätmine on saadaval eraldi lülitina (mõned reklaamid võivad siiski esituda).
+• Privaatne, tasuta ja avatud lähtekoodiga: Kõik seaded püsivad lokaalselt sinu brauseris ilma jälgimiseta. Lähtekood ja tugi: https://github.com/lenadweb/yt-clean

@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts engelleyici, akış filtreleri ve video kontrolü"
+    "message": "YouTube Clean: Shorts, Öneriler, Yorumlar ve Oto-Dublajı Gizle"
   },
   "appDescription": {
-    "message": "Shorts engelleyin, önerileri gizleyin, kelime veya kanala göre filtreleyin. Otomatik dublajı kapatın, video hızını ayarlayın."
+    "message": "Odaklı YouTube: Shorts, öneriler, yorumlar, AI ve izlenenleri gizle. Oto-dublajı durdur, akışı filtrele ve H.264'ü zorla."
   },
   "actionTitle": {
     "message": "YouTube ayarlarını aç"

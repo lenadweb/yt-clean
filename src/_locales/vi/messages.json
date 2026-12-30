@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: chặn Shorts, lọc và điều khiển video"
+    "message": "YouTube Clean: Ẩn Shorts, Đề xuất, Bình luận & Tắt lồng tiếng"
   },
   "appDescription": {
-    "message": "Chặn Shorts, ẩn đề xuất, lọc video theo từ khóa hoặc kênh. Tắt lồng tiếng tự động và chỉnh tốc độ phát."
+    "message": "YouTube không xao nhãng: ẩn Shorts, đề xuất, bình luận, AI & video đã xem. Tắt lồng tiếng tự động, lọc bảng tin và ép H.264."
   },
   "actionTitle": {
     "message": "Mở cài đặt YouTube"

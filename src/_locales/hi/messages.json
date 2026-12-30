@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts ब्लॉकर, वीडियो फ़िल्टर और प्लेबैक नियंत्रण"
+    "message": "YouTube Clean: Shorts, सुझाव, टिप्पणियाँ और ऑटो-डब छिपाएँ"
   },
   "appDescription": {
-    "message": "Shorts और सुझाव छिपाएँ। शब्द या चैनल से वीडियो फ़िल्टर करें, ऑटो-डबिंग बंद करें और प्लेबैक गति बदलें।"
+    "message": "बिना भटकाव YouTube: Shorts, सुझाव, टिप्पणियाँ, AI और देखे वीडियो छिपाएँ। ऑटो-डब बंद करें, फ़ीड फ़िल्टर करें व H.264 चलाएँ।"
   },
   "actionTitle": {
     "message": "YouTube Clean सेटिंग्स"

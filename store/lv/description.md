@@ -1,34 +1,35 @@
-YouTube Clean apvieno Shorts bloķēšanu, video filtrus un atskaņošanas vadību bezmaksas atvērtā pirmkoda paplašinājumā. Atjaunojiet oriģinālos nosaukumus un skaņu, maziniet traucēkļus un pielāgojiet atskaņotāju mācībām, pamācībām un citiem video.
+Atgūstiet kontroli pār YouTube datorā. YouTube Clean pārvērš YouTube par ātru atskaņotāju bez traucēkļiem — paslēpiet Shorts, ieteikumus, komentārus, MI kopsavilkumus un jau noskatītos video, izslēdziet automātisko dublēšanu un automātiski tulkotos nosaukumus, filtrējiet plūsmu pēc atslēgvārdiem vai ilguma un piespiediet H.264 atskaņošanu vienā ērtā pārlūka sānu panelī.
 
-Ko varat mainīt:
-- Paslēpt Shorts sadaļas un izvēlnes vienumu. Tiešās saites joprojām ir pieejamas.
-- Paslēpt ieteikumus blakus video, komentārus, tiešraides tērzēšanu un beigu ekrāna kartītes.
-- Paslēpt skatītos video, miksus, atskaņošanas sarakstus un tikai kanāla dalībniekiem paredzētos video.
-- Filtrēt pēc vārdiem video nosaukumā vai kanāla vārdā un pēc ilguma. Šie filtri neattiecas uz meklēšanas rezultātiem.
-- Rādīt oriģinālos nosaukumus un izvēlēties oriģinālo audio celiņu automātiskās dublēšanas vietā, ja tas ir pieejams.
-- Izmantot mazākus sīktēlus un kompaktu izkārtojumu, izslēgt priekšskatījumus, uzvedot kursoru.
-- Mainīt ātrumu no 0.25x līdz 3x parasto video lapās.
-- Paslēpt sānu izvēlnes vienumus vai pēc pierakstīšanās atvērt Abonementus sākumlapas vietā.
+Neatkarīgi no tā, vai vēlaties mācīties bez algoritmiskiem traucēkļiem, neļaut YouTube automātiski dublēt video citā valodā vai samazināt klēpjdatora procesora noslodzi un akumulatora patēriņu, YouTube Clean sniedz precīzu kontroli pār katru YouTube saskarnes daļu.
 
-Atslēgvārdu, kanālu nosaukumu un ilguma filtrs
-Pievienojiet vārdus no nosaukumiem vai kanālu vārdiem, lai paslēptu atbilstošās kartītes. Iestatiet minimālo un maksimālo ilgumu; tiešraides un kartītes bez nolasāma ilguma paliek redzamas. Vārdu un ilguma filtri neattiecas uz meklēšanas rezultātiem un nebloķē kanālu kontus vai tiešās saites.
+PASLĒPIET SHORTS UN TRAUCĒKĻUS
 
-Automātiskās dublēšanas un nosaukumu tulkošanas izslēgšana
-Izvēlieties oriģinālo audio celiņu, kad tas pieejams, un atjaunojiet sākotnējos nosaukumus automātisko tulkojumu vietā. Opcijas netulko saturu un nepievieno trūkstošus audio celiņus.
+• Noņemiet YouTube Shorts visur: Paslēpiet Shorts joslas sākumlapā, meklēšanas rezultātos un kanālos, kā arī noņemiet Shorts no navigācijas izvēlnes. Tiešās saites uz Shorts joprojām darbojas, kad vien tās ir nepieciešamas.
+• Tīra skatīšanās lapa un ieteikumi: Paslēpiet ieteiktos video blakus atskaņotājam, komentārus, tiešraides tērzēšanu, beigu ekrāna kartītes, preces un biļetes, darbību pogas, patīk/nepatīk skaitītājus un video aprakstus.
+• Paslēpiet MI lieko saturu: Noņemiet YouTube MI (AI) kopsavilkumus, Gemini AI paneļus aprakstos un pogu Jautāt (Ask).
+• Tīras plūsmas un navigācija: Paslēpiet Izpētīt, Populārākie, Ziņas, Miksi un atskaņošanas saraksti, tikai dalībniekiem paredzētos video, automātiskos priekšskatījumus ar peles kursoru, kanālu reklāmkadrus, reklāmkarogus, sponsorētās kartītes un atsevišķus sānjoslas izvēlnes vienumus.
+• Atveriet Abonementus sākumlapas vietā: Kad esat pierakstījies, novirziet sākumlapu un YouTube logotipu tieši uz Abonementu plūsmu — vai ieslēdziet Bezgalīgo sākuma plūsmu, lai ritinātu tālāk par YouTube noklusējuma ierobežojumu.
 
-Meklēšanas, kanālu un aprakstu tīrīšana
-Slēpiet MI kopsavilkumus meklēšanā, saistītus vaicājumus, kanālu kartītes un informācijas paneļus. Noņemiet no skata kanālu banerus un reklāmkadrus, produktus un biļetes. Aprakstā izvēlieties MI kopsavilkuma, transkripta, nodaļu, minēto personu un saistīto video redzamību. Autora saturs paliek neskarts.
+APTURĒT AUTOMĀTISKO DUBLĒŠANU UN TULKOTOS NOSAUKUMUS
 
-Kompakta plūsma, sānu izvēlne un bezgalīga ritināšana
-Samaziniet sīktēlus sākumlapā, meklēšanā un pie atskaņotāja. Slēpiet paziņojumus, meklēšanu ar balsi, augšupielādes pogu, Vēsturi vai Skatīties vēlāk. Izvēles bezgalīgā sākumlapas plūsma ielādē ieteikumus cilnē Visi, kad saraksts beidzas. Pēc pierakstīšanās varat sākt ar Abonementiem.
+• Atskaņojiet oriģinālo skaņas celiņu: Automātiski pārslēdz automātiski dublētos video atpakaļ uz autora oriģinālo skaņas celiņu (joprojām ļaujot manuāli izvēlēties citu celiņu).
+• Rādiet oriģinālos video nosaukumus: Atjauno autora oriģinālo nosaukumu YouTube automātiski tulkotā nosaukuma vietā, iegūstot to tieši no publiskajiem youtube.com metadatiem bez trešo pušu serveriem.
 
-Ātrums, H.264 un kadru ātrums
-Mainiet ātrumu ar slīdni 0.05x soļos. Piespiediet H.264, bloķējot VP9 un AV1, vai bloķējiet 60 fps straumes; pieejamās izšķirtspējas var samazināties. Enhanced Bitrate vajag Premium un piemērotu straumi. Automātiskās atskaņošanas slēdža paslēpšana neizslēdz nākamā video automātisku sākšanu.
+VIEDIE PLŪSMAS FILTRI UN NOSKATĪTIE VIDEO
 
-Noklikšķiniet uz paplašinājuma ikonas, lai atvērtu sānu paneli. Sāciet ar līdzsvaroto iestatījumu kopu un pielāgojiet katru opciju. Galvenais slēdzis vai īsinājumtaustiņš ieslēdz un izslēdz jūsu konfigurāciju. Darbojas datora vietnē pārlūkā Chrome.
+• Paslēpiet noskatītos video: Automātiski paslēpiet video, kurus jau esat noskatījies (sākot no 34 % progresa), sākumlapā, Abonementos, kanālos un ieteikumos.
+• Filtrējiet pēc atslēgvārdiem un kanālu nosaukumiem: Paslēpiet video, kuru nosaukums vai kanāla nosaukums atbilst jebkuram jūsu pievienotajam vārdam vai frāzei.
+• Filtrējiet pēc video ilguma: Iestatiet minimālo un/vai maksimālo garumu, lai izlaistu pārāk īsus vai pārāk garus klipus. Atslēgvārdu un ilguma filtri neskar meklēšanas rezultātus.
 
-Varat paslēpt arī sponsorētas kartītes un reklāmkarogus. Izvēles automātiskā reklāmu izlaišana ir eksperimentāla un negarantē atskaņošanu bez reklāmām.
+ATSKAŅOŠANAS ĀTRUMS, KODEKS (H.264) UN BITU ĀTRUMS
 
-Bez maksas un reģistrācijas. Iestatījumi paliek pārlūkā, lietojums netiek automātiski izsekots. Ja nosūtāt atsauksmi, ziņojums un paplašinājuma versija nonāk pie izstrādātāja caur PostHog. Pārlūkošanas vēsture un konta dati netiek pievienoti.
+• Plūstošs atskaņošanas ātruma slīdnis: Regulējiet parasto video ātrumu no 0,25× līdz 3× tieši atskaņotājā.
+• Piespiediet H.264 un bloķējiet 60 fps: Bloķējiet VP9 un AV1, lai piespiestu aparatūras dekodētu H.264 (līdz 1080p) un ierobežotu atskaņošanu līdz 30 fps — samazinot CPU slodzi, ventilatora troksni un akumulatora patēriņu vecākos vai plānos klēpjdatoros.
+• Dodiet priekšroku uzlabotam bitu ātrumam un joslas platuma pastiprināšanai: Dodiet priekšroku YouTube Premium Enhanced Bitrate un palieliniet atskaņotāja noteikto joslas platumu.
 
-Kods un palīdzība: https://github.com/lenadweb/yt-clean
+IEPRIEKŠIESTATĪJUMI, SAĪSNES UN PRIVĀTUMS
+
+• Gatavi iepriekšiestatījumi: Sāciet ar Vieglu, Līdzsvarotu vai Maksimālu tīrīšanu — vai izveidojiet savu pielāgoto konfigurāciju un jebkurā laikā atiestatiet.
+• Tūlītēja ieslēgšana/izslēgšana: Noklikšķiniet uz rīkjoslas ikonas, lai atvērtu sānu paneli, vai nospiediet Ctrl+Shift+Y (Cmd+Shift+Y Mac datoros), lai ieslēgtu vai izslēgtu YouTube Clean.
+• Godīga reklāmu apstrāde: Paslēpiet sponsorētās plūsmas kartītes un YouTube reklāmkarogus. Eksperimentāla automātiska reklāmu izlaišana ir pieejama kā atsevišķs slēdzis (dažas reklāmas joprojām var tikt atskaņotas).
+• Privāti, bez maksas un atvērtā koda: Visi iestatījumi paliek lokāli jūsu pārlūkprogrammā bez izsekošanas. Pirmkods un atbalsts: https://github.com/lenadweb/yt-clean

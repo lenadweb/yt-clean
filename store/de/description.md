@@ -1,34 +1,35 @@
-YouTube Clean vereint Shorts-Blocker, Videofilter und Wiedergabesteuerung in einer kostenlosen Open-Source-Erweiterung. Entferne Ablenkungen im Feed, nutze Originaltitel und Originalton und passe den Player für Tutorials, Vorlesungen oder andere Videos an.
+Hol dir die Kontrolle über YouTube am Desktop zurück. YouTube Clean verwandelt YouTube in einen schnellen, ablenkungsfreien Player — blende Shorts, Empfehlungen, Kommentare, KI-Zusammenfassungen und bereits gesehene Videos aus, deaktiviere automatische Synchronisation und automatisch übersetzte Titel, filtere deinen Feed nach Stichwörtern oder Videolänge und erzwinge H.264-Wiedergabe über ein übersichtliches Seitenpanel im Browser.
 
-Deine Möglichkeiten:
-- Shorts-Bereiche und den Menüeintrag ausblenden. Direkte Links bleiben erreichbar.
-- Empfehlungen neben dem Video, Kommentare, Livechat und Abspann-Karten ausblenden.
-- Bereits angesehene Videos, Mixe, Playlists und Videos nur für Kanalmitglieder ausblenden.
-- Nach Wörtern im Videotitel oder Kanalnamen und nach Videolänge filtern. Diese Filter gelten nicht für Suchergebnisse.
-- Originaltitel anzeigen und, wenn verfügbar, die Originaltonspur statt der automatischen Synchronisation wählen.
-- Kleinere Vorschaubilder und ein kompaktes Layout nutzen; Vorschauen beim Darüberfahren deaktivieren.
-- Die Geschwindigkeit auf normalen Videoseiten von 0.25x bis 3x einstellen.
-- Menüpunkte ausblenden oder nach der Anmeldung Abos statt der Startseite öffnen.
+Egal, ob du ohne algorithmische Ablenkung lernen, YouTubes automatisches Dubbing in eine andere Sprache stoppen oder CPU-Last und Akkuverbrauch auf dem Laptop senken möchtest: YouTube Clean gibt dir präzise Kontrolle über jeden Bereich der YouTube-Oberfläche.
 
-Stichwortfilter, Kanalnamen und Videolänge
-Trage Wörter aus Videotiteln oder Kanalnamen ein, um passende Karten auszublenden. Lege eine minimale und maximale Videolänge fest. Livestreams und Karten ohne lesbare Dauer bleiben sichtbar. Wort- und Längenfilter gelten nicht für Suchergebnisse; sie sperren weder Kanalkonten noch direkte Links.
+SHORTS & ABLENKUNGEN AUSBLENDEN
 
-Automatische Synchronisation und Titelübersetzung ausschalten
-Wähle die Originaltonspur statt der automatischen Synchronisation, wenn sie verfügbar ist. Stelle Originaltitel anstelle automatisch übersetzter Videotitel wieder her. Die Optionen übersetzen keine Inhalte und ergänzen keine vom Ersteller nicht angebotenen Tonspuren.
+• YouTube Shorts überall entfernen: Blende Shorts-Regale auf der Startseite, in den Suchergebnissen und auf Kanälen aus und entferne Shorts aus dem Navigationsmenü. Direkte Links zu Shorts funktionieren weiterhin jederzeit.
+• Aufgeräumte Wiedergabeseite & Empfehlungen: Blende empfohlene Videos neben dem Player, Kommentare, Live-Chat, Abspannkarten, Merch & Tickets, Aktionsbuttons, Like-/Dislike-Zähler und Videobeschreibungen aus.
+• KI-Elemente ausblenden: Entferne YouTube-KI-Zusammenfassungen, Gemini-KI-Felder in Beschreibungen und den „Fragen“-Button.
+• Saubere Feeds & Navigation: Blende Entdecken, Trends, Nachrichten, Mixes & Playlists, Videos nur für Mitglieder, automatische Hover-Vorschauen, Kanaltrailer, Banner, gesponserte Karten und einzelne Einträge im Seitenmenü aus.
+• Abos statt Startseite öffnen: Leite die Startseite und das YouTube-Logo im angemeldeten Zustand direkt auf deinen Abo-Feed um — oder aktiviere den endlosen Startseiten-Feed, um über das Standardlimit von YouTube hinaus weiterzuscrollen.
 
-Suche, Kanalseiten und Beschreibungen aufräumen
-Blende KI-Zusammenfassungen in der Suche, verwandte Suchanfragen, Kanalkarten und Infobereiche aus. Entferne Kanalbanner und Trailer sowie Produkt- und Ticketbereiche. In der Videobeschreibung kannst du KI-Zusammenfassung, Transkript, Kapitel, erwähnte Personen und ähnliche Videos einzeln einblenden oder ausblenden. Der Inhalt des Erstellers bleibt erhalten.
+AUTO-DUBBING & AUTO-ÜBERSETZTE TITEL STOPPEN
 
-Kompakter Feed, Seitenmenü und endloses Scrollen
-Verkleinere Vorschaubilder auf der Startseite, in der Suche und neben dem Player. Entferne Benachrichtigungen, Sprachsuche, Upload-Schaltfläche, Verlauf oder Später ansehen aus der Navigation. Der optionale endlose Startseiten-Feed lädt im Tab Alle weitere Vorschläge, wenn der Feed endet. Angemeldet kannst du mit Abos statt der Startseite beginnen.
+• Original-Audiospur abspielen: Schaltet automatisch synchronisierte Videos direkt zurück auf die Original-Audiospur des Creators (manuelle Sprachwahl bleibt weiterhin möglich).
+• Original-Videotitel anzeigen: Stellt den ursprünglichen Titel des Creators statt der automatischen YouTube-Übersetzung wieder her — direkt aus öffentlichen youtube.com-Metadaten ohne Drittanbieter-Server.
 
-Videotempo, H.264 und Bildrate
-Stelle die Geschwindigkeit mit dem Regler im Player in 0.05x-Schritten ein. Erzwinge H.264 durch Blockieren von VP9 und AV1 oder blockiere 60-fps-Streams; dies kann die verfügbare Auflösung begrenzen. Enhanced Bitrate setzt Premium und einen passenden Stream voraus. Das Ausblenden des Autoplay-Schalters entfernt die Schaltfläche, deaktiviert aber nicht den automatischen Start des nächsten Videos.
+SMARTE FEED-FILTER & GESEHENE VIDEOS
 
-Öffne die Seitenleiste über das Erweiterungssymbol. Beginne mit der ausgewogenen Voreinstellung und passe einzelne Optionen an. Hauptschalter und Tastenkürzel schalten deine Konfiguration ein oder aus. Für die Desktop-Website in Chrome.
+• Gesehene Videos ausblenden: Blende bereits angesehene Videos (ab 34 % Wiedergabefortschritt) automatisch auf der Startseite, in den Abos, auf Kanälen und in den Empfehlungen aus.
+• Nach Stichwörtern & Kanalnamen filtern: Blende Videos aus, deren Titel oder Kanalname beliebige von dir festgelegte Wörter oder Ausdrücke enthält.
+• Nach Videolänge filtern: Lege eine Mindest- und/oder Höchstdauer fest, um zu kurze oder zu lange Clips auszublenden. Stichwort- und Dauerfilter lassen Suchergebnisse unverändert.
 
-Auch gesponserte Karten und Banner lassen sich ausblenden. Das optionale automatische Überspringen von Werbung ist experimentell und garantiert keine werbefreie Wiedergabe.
+GESCHWINDIGKEIT, CODEC (H.264) & BITRATE
 
-Ohne Bezahlung oder Registrierung. Einstellungen bleiben im Browser; die Nutzung wird nicht automatisch erfasst. Sendest du Feedback, erhält der Entwickler deine Nachricht und die Erweiterungsversion über PostHog. Browserverlauf und Kontodaten werden nicht angehängt.
+• Stufenloser Geschwindigkeitsregler: Passe die Wiedergabegeschwindigkeit normaler Videos direkt im Player von 0,25× bis 3× an.
+• H.264 erzwingen & 60 fps blockieren: Blockiere VP9 und AV1, um hardwarebeschleunigtes H.264 (bis 1080p) zu erzwingen, und begrenze die Wiedergabe auf 30 fps — für weniger CPU-Auslastung, leisere Lüfter und längere Akkulaufzeit auf älteren oder dünnen Laptops.
+• Erweiterte Bitrate & Bandbreiten-Boost: Bevorzuge YouTube Premium Enhanced Bitrate und erhöhe die vom Player erkannte Bandbreite.
 
-Quellcode und Hilfe: https://github.com/lenadweb/yt-clean
+PRESETS, KURZBEFEHL & DATENSCHUTZ
+
+• Fertige Presets: Starte mit Leicht, Ausgewogen oder Maximal — oder erstelle dein eigenes benutzerdefiniertes Setup und setze es jederzeit zurück.
+• Sofort umschalten: Klicke auf das Symbolleisten-Icon, um das Seitenpanel zu öffnen, oder drücke Strg+Umschalt+Y (Cmd+Shift+Y auf dem Mac), um YouTube Clean ein- oder auszuschalten.
+• Ehrlicher Umgang mit Werbung: Blende gesponserte Feed-Karten und YouTube-Banner aus. Ein experimentelles automatisches Überspringen von Werbung ist als separate Option verfügbar (einige Anzeigen können dennoch abgespielt werden).
+• Privat, kostenlos & Open Source: Alle Einstellungen bleiben lokal in deinem Browser, ganz ohne Tracking. Quellcode und Support: https://github.com/lenadweb/yt-clean

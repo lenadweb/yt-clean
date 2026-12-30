@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts Blocker, Feed Filters & Video Controls"
+    "message": "YouTube Clean: Hide Shorts, Recommendations, Comments & Auto-Dub"
   },
   "appDescription": {
-    "message": "Block Shorts, hide recommendations, filter videos by keyword or channel name. Stop auto-dubbing and control playback speed."
+    "message": "Distraction-free YouTube: hide Shorts, recommendations, comments, AI & watched videos. Stop auto-dub, filter feeds & force H.264."
   },
   "actionTitle": {
     "message": "Click to open Youtube Settings"

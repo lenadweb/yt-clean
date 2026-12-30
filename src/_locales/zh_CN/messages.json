@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean：屏蔽 Shorts、视频筛选与播放控制"
+    "message": "YouTube Clean：隐藏 Shorts、推荐、评论与关闭自动配音"
   },
   "appDescription": {
-    "message": "屏蔽 Shorts、隐藏推荐，按关键词或频道名筛选视频。关闭自动配音和标题翻译，调整播放速度。"
+    "message": "无干扰 YouTube：隐藏 Shorts、推荐、评论、AI 摘要和已观看视频。关闭自动配音还原原声，支持信息流筛选与强制 H.264。"
   },
   "actionTitle": {
     "message": "YouTube Clean 设置"

@@ -1,34 +1,35 @@
-YouTube Clean; Shorts engelleyici, video filtreleri ve oynatma kontrollerini ücretsiz, açık kaynaklı bir uzantıda birleştirir. Orijinal başlıkları ve sesi geri getirin, dikkat dağıtan öğeleri azaltın ve oynatıcıyı dersler, rehberler ve diğer videolar için düzenleyin.
+Masaüstünde YouTube’un kontrolünü geri alın. YouTube Clean, YouTube’u hızlı ve dikkat dağıtmayan bir oynatıcıya dönüştürür — tek bir düzenli tarayıcı yan panelinden Shorts videolarını, önerileri, yorumları, yapay zeka özetlerini ve izlenmiş videoları gizleyin, otomatik dublajı ve otomatik çevrilen başlıkları kapatın, akışınızı anahtar kelime veya süreye göre filtreleyin ve H.264 oynatmayı zorlayın.
 
-Neleri değiştirebilirsiniz?
-- Shorts bölümlerini ve menü öğesini gizleyin. Doğrudan bağlantılar erişilebilir kalır.
-- Videonun yanındaki önerileri, yorumları, canlı sohbeti ve bitiş ekranı kartlarını gizleyin.
-- İzlenen videoları, karmaları, oynatma listelerini ve yalnızca kanal üyelerine sunulan videoları gizleyin.
-- Video başlığı veya kanal adındaki kelimelere ve video süresine göre filtreleyin. Bu filtreler arama sonuçlarına uygulanmaz.
-- Orijinal başlıkları gösterin; varsa otomatik dublaj yerine orijinal ses parçasını seçin.
-- Küçük resimleri küçültün, kompakt düzeni kullanın ve fareyle üzerine gelince başlayan önizlemeleri kapatın.
-- Normal video sayfalarında hızı 0.25x ile 3x arasında ayarlayın.
-- Yan menü öğelerini gizleyin veya oturum açıkken Ana Sayfa yerine Abonelikler’i açın.
+İster algoritma tuzaklarına düşmeden ders çalışmak, ister YouTube’un videoları otomatik olarak başka bir dile dublajlamasını durdurmak, ister dizüstü bilgisayarınızın işlemci kullanımını ve pil tüketimini azaltmak isteyin; YouTube Clean, YouTube arayüzünün her parçası üzerinde ince ayarlı kontrol sunar.
 
-Anahtar kelime, kanal adı ve süre filtresi
-Başlık veya kanal adlarından kelimeler ekleyerek eşleşen kartları gizleyin. En kısa ve en uzun süreyi belirleyin; canlı yayınlar ve süresi okunamayan kartlar görünür kalır. Kelime ve süre filtreleri arama sonuçlarını kapsamaz; kanal hesaplarını veya doğrudan bağlantıları engellemez.
+SHORTS VE DİKKAT DAĞITICILARI GİZLEYİN
 
-Otomatik dublajı ve başlık çevirisini kapatma
-Varsa orijinal ses parçasını seçin ve otomatik çeviriler yerine orijinal başlıkları gösterin. Seçenekler içerik çevirmez veya olmayan ses parçaları eklemez.
+• YouTube Shorts’u Her Yerden Kaldırın: Ana sayfadaki, arama sonuçlarındaki ve kanallardaki Shorts raflarını gizleyin ve gezinme menüsünden Shorts’u kaldırın. İhtiyacınız olduğunda doğrudan Shorts bağlantıları çalışmaya devam eder.
+• Temiz İzleme Sayfası ve Öneriler: Oynatıcının yanındaki önerilen videoları, yorumları, canlı sohbeti, bitiş ekranı kartlarını, ürün ve biletleri, işlem düğmelerini, beğeni/beğenmeme sayaçlarını ve video açıklamalarını gizleyin.
+• Yapay Zeka Karmaşasını Gizleyin: YouTube yapay zeka (AI) özetlerini, açıklamalardaki Gemini AI panellerini ve Sor (Ask) düğmesini kaldırın.
+• Temiz Akışlar ve Gezinme: Keşfet, Trendler, Haberler, Miksler ve Oynatma Listeleri, yalnızca üyelere özel videolar, fareyle üzerine gelince açılan otomatik önizlemeler, kanal fragmanları, afişler, sponsorlu kartlar ve tekil yan menü öğelerini gizleyin.
+• Ana Sayfa Yerine Abonelikleri Açın: Oturum açtığınızda ana sayfayı ve YouTube logosunu doğrudan Abonelikler akışınıza yönlendirin — ya da YouTube’un varsayılan akış sınırının ötesine kaydırmaya devam etmek için Sonsuz Ana Sayfa Akışını etkinleştirin.
 
-Arama, kanal sayfası ve açıklama temizliği
-Aramadaki yapay zekâ özetlerini, ilgili aramaları, kanal kartlarını ve bilgi panellerini gizleyin. Kanal banner ve fragmanlarını, ürünleri ve biletleri görünümden kaldırın. Açıklamada yapay zekâ özeti, transkript, bölümler, bahsedilen kişiler ve ilgili videoların görünürlüğünü seçin. İçerik üreticinin sunduğu hâliyle kalır.
+OTOMATİK DUBLAJI VE ÇEVRİLEN BAŞLIKLARI DURDURUN
 
-Kompakt akış, yan menü ve sonsuz kaydırma
-Ana Sayfa, arama ve oynatıcı yanındaki küçük resimleri küçültün. Bildirimleri, sesli aramayı, yükleme düğmesini, Geçmiş veya Daha sonra izle öğelerini gizleyin. İsteğe bağlı sonsuz ana akış, liste bittiğinde Tümü sekmesinde öneri yükler. Oturum açıkken Abonelikler’den başlayabilirsiniz.
+• Orijinal Ses Parçasını Oynatın: Otomatik dublajlanan videoları otomatik olarak içerik üreticisinin orijinal ses parçasına geri döndürür (istediğinizde başka bir ses parçasını elle seçmeye devam edebilirsiniz).
+• Orijinal Video Başlıklarını Gösterin: YouTube’un otomatik çevirdiği başlık yerine içerik üreticisinin orijinal başlığını geri yükler; üçüncü taraf sunucu kullanmadan doğrudan herkese açık youtube.com meta verilerinden alınır.
 
-Hız, H.264 ve kare hızı
-Oynatıcı kaydırıcısıyla hızı 0.05x adımlarla ayarlayın. VP9 ve AV1’i engelleyerek H.264 kullanın veya 60 fps akışlarını engelleyin; kullanılabilir çözünürlükler azalabilir. Enhanced Bitrate için Premium ve uygun akış gerekir. Otomatik oynatma anahtarını gizlemek sonraki videonun otomatik başlamasını kapatmaz.
+AKILLI AKIŞ FİLTRELERİ VE İZLENEN VİDEOLAR
 
-Yan paneli açmak için uzantı simgesine tıklayın. Dengeli ön ayarla başlayıp her seçeneği düzenleyin. Ana anahtar veya klavye kısayolu yapılandırmanızı açıp kapatır. Chrome’da masaüstü web sitesinde çalışır.
+• İzlenen Videoları Gizleyin: Ana sayfada, Aboneliklerde, kanallarda ve önerilerde daha önce izlediğiniz videoları (%34 ilerlemeden itibaren) otomatik olarak gizleyin.
+• Anahtar Kelimelere ve Kanal Adlarına Göre Filtreleyin: Başlığı veya kanal adı eklediğiniz herhangi bir kelime ya da ifadeyle eşleşen videoları gizleyin.
+• Video Süresine Göre Filtreleyin: Çok kısa veya çok uzun klipleri atlamak için minimum ve/veya maksimum video uzunluğu belirleyin. Anahtar kelime ve süre filtreleri arama sonuçlarına dokunmaz.
 
-Sponsorlu kartları ve banner’ları da gizleyebilirsiniz. İsteğe bağlı otomatik reklam atlama deneyseldir; reklamsız oynatmayı garanti etmez.
+OYNATMA HIZI, KODEK (H.264) VE BİT HIZI KONTROLLERİ
 
-Ödeme veya hesap gerekmez. Ayarlar tarayıcıda kalır, kullanım otomatik olarak izlenmez. Geri bildirim gönderirseniz mesajınız ve uzantı sürümü PostHog üzerinden geliştiriciye iletilir. Tarama geçmişi ve hesap bilgileri eklenmez.
+• Akıcı Oynatma Hızı Kaydırıcısı: Normal video hızını doğrudan oynatıcı içinde 0,25× ile 3× arasında ayarlayın.
+• H.264’ü Zorlayın ve 60 fps’yi Engelleyin: Donanım hızlandırmalı H.264’ü (1080p’ye kadar) zorlamak için VP9 ve AV1’i engelleyin ve oynatmayı 30 fps ile sınırlayın — eski veya ince dizüstü bilgisayarlarda CPU yükünü, fan gürültüsünü ve pil tüketimini azaltın.
+• Gelişmiş Bit Hızını Tercih Edin ve Bant Genişliği Artışı: YouTube Premium Enhanced Bitrate’i tercih edin ve oynatıcının algıladığı bant genişliğini artırın.
 
-Kaynak kodu ve destek: https://github.com/lenadweb/yt-clean
+HAZIR AYARLAR, KISAYOLLAR VE GİZLİLİK
+
+• Hazır Profiller: Hafif, Dengeli veya Maksimum temizlik ile başlayın — ya da kendi Özel düzeninizi oluşturup istediğiniz zaman sıfırlayın.
+• Anında Aç/Kapat: Yan paneli açmak için araç çubuğu simgesine tıklayın veya YouTube Clean’i açıp kapatmak için Ctrl+Shift+Y (Mac’te Cmd+Shift+Y) tuşlarına basın.
+• Dürüst Reklam Yönetimi: Sponsorlu akış kartlarını ve YouTube afişlerini gizleyin. Deneysel otomatik reklam atlama ayrı bir anahtar olarak sunulur (bazı reklamlar yine de oynatılabilir).
+• Gizli, Ücretsiz ve Açık Kaynak: Tüm ayarlar hiçbir izleme olmadan yerel olarak tarayıcınızda saklanır. Kaynak kodu ve destek: https://github.com/lenadweb/yt-clean

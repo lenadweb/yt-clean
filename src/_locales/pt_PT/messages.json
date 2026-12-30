@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: bloqueador de Shorts, filtros e controlos de vídeo"
+    "message": "YouTube Clean: Ocultar Shorts, Recomendações, Comentários e Auto-Dub"
   },
   "appDescription": {
-    "message": "Bloqueie Shorts, oculte recomendações e filtre por palavra ou canal. Desative a dobragem automática e ajuste a velocidade do vídeo."
+    "message": "YouTube sem distrações: oculte Shorts, recomendações, comentários, IA e vídeos vistos. Áudio original, filtros e H.264."
   },
   "actionTitle": {
     "message": "Definições do YouTube Clean"

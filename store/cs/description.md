@@ -1,34 +1,35 @@
-YouTube Clean spojuje blokování Shorts, filtry videí a ovládání přehrávání v bezplatném rozšíření s otevřeným kódem. Omezte rušivé prvky, obnovte původní názvy a zvuk a přizpůsobte přehrávač výuce, návodům i dalším videím.
+Získejte zpět kontrolu nad YouTube na počítači. YouTube Clean promění YouTube v rychlý přehrávač bez rušivých prvků — skryjte Shorts, doporučená videa, komentáře, AI souhrny a zhlédnutá videa, vypněte automatický dabing a automatický překlad názvů, filtrujte feed podle klíčových slov či délky a vynuťte kodek H.264 z jednoho přehledného bočního panelu prohlížeče.
 
-Co můžete změnit:
-- Skrýt sekce Shorts i položku nabídky. Přímé odkazy zůstávají dostupné.
-- Skrýt doporučení vedle videa, komentáře, živý chat a karty závěrečné obrazovky.
-- Skrýt zhlédnutá videa, mixy, playlisty a videa pouze pro členy kanálu.
-- Filtrovat podle slov v názvu videa nebo kanálu a podle délky. Tyto filtry se nevztahují na výsledky vyhledávání.
-- Zobrazit původní názvy a zvolit původní zvukovou stopu místo automatického dabingu, pokud je dostupná.
-- Používat menší náhledy a kompaktní rozložení, vypnout přehrávání náhledů po najetí myší.
-- Nastavit rychlost od 0.25x do 3x na stránkách běžných videí.
-- Skrýt položky postranní nabídky nebo po přihlášení otevírat Odběry místo domovské stránky.
+Ať už se chcete učit bez algoritmických doporučení, zabránit YouTube v automatickém dabování videí do jiného jazyka, nebo snížit zátěž procesoru a spotřebu baterie notebooku, YouTube Clean vám dá přesnou kontrolu nad každou částí rozhraní YouTube.
 
-Filtr klíčových slov, názvů kanálů a délky
-Přidejte slova z názvů videí nebo kanálů pro skrytí odpovídajících karet. Nastavte minimální a maximální délku; živá vysílání a karty bez čitelné délky zůstanou viditelné. Filtry slov a délky neplatí ve výsledcích vyhledávání a neblokují účty kanálů ani přímé odkazy.
+SKRYTÍ SHORTS A RUŠIVÝCH PRVKŮ
 
-Vypnutí automatického dabingu a překladu názvů
-Vyberte původní zvukovou stopu, pokud je dostupná, a obnovte původní názvy místo automatických překladů. Tyto možnosti nepřekládají obsah ani nepřidávají chybějící zvukové stopy.
+• Odstraňte YouTube Shorts všude: skryjte sekce Shorts na domovské stránce, ve výsledcích vyhledávání a na kanálech a odeberte Shorts z navigačního menu. Přímé odkazy na Shorts nadále fungují, kdykoli je potřebujete.
+• Čistá stránka videa a doporučení: skryjte doporučená videa vedle přehrávače, komentáře, živý chat, závěrečné obrazovky, merch a vstupenky, akční tlačítka, počítadla lajků a dislajků i popisy videí.
+• Skryjte prvky AI: odstraňte AI souhrny YouTube, panely Gemini AI v popisech a tlačítko Zeptat se (Ask).
+• Čisté feedy a navigace: skryjte Prozkoumat, Trendy, Zprávy, Mixy a playlisty, videa jen pro členy, automatické náhledy po najetí myší, upoutávky kanálů, bannery, sponzorované karty a jednotlivé položky bočního menu.
+• Otevírat Odběry místo Domovské stránky: přesměrujte domovskou stránku a logo YouTube přímo na Odběry po přihlášení — nebo zapněte nekonečný domovský feed a posouvejte dál za výchozí limit YouTube.
 
-Vyčištění hledání, kanálů a popisů
-Skryjte AI souhrny v hledání, související dotazy, karty kanálů a informační panely. Odstraňte z pohledu bannery a upoutávky kanálů, produkty a vstupenky. V popisu zvolte viditelnost AI souhrnu, přepisu, kapitol, zmíněných osob a souvisejících videí. Obsah autora zůstává nedotčený.
+VYPNUTÍ AUTOMATICKÉHO DABINGU A PŘEKLADU NÁZVŮ
 
-Kompaktní rozložení, boční menu a nekonečné posouvání
-Zmenšete náhledy na hlavní stránce, v hledání a vedle přehrávače. Odstraňte z menu oznámení, hlasové hledání, tlačítko nahrávání, Historii či Přehrát později. Volitelný nekonečný domovský kanál načítá další doporučení na kartě Vše, když seznam skončí. Po přihlášení můžete začínat v Odběrech.
+• Přehrávání původní zvukové stopy: automaticky přepne videa s automatickým dabingem zpět na původní zvuk tvůrce (jinou stopu si můžete kdykoli zvolit ručně).
+• Zobrazení původních názvů videí: obnoví původní název tvůrce místo automaticky přeloženého názvu YouTube přímo z veřejných metadat youtube.com bez serverů třetích stran.
 
-Rychlost, H.264 a snímková frekvence
-Nastavujte rychlost posuvníkem v krocích 0.05x. Vynuťte H.264 blokováním VP9 a AV1 nebo blokujte streamy 60 fps; dostupná rozlišení se mohou omezit. Enhanced Bitrate vyžaduje Premium a vhodný stream. Skrytí přepínače automatického přehrávání nevypíná automatické spuštění dalšího videa.
+CHYTRÉ FILTRY FEEDU A ZHLÉDNUTÁ VIDEA
 
-Kliknutím na ikonu rozšíření otevřete boční panel. Začněte vyváženou předvolbou a upravte jednotlivé možnosti. Hlavní přepínač nebo klávesová zkratka zapne či vypne vaše nastavení. Funguje na webu pro počítače v Chrome.
+• Skrytí zhlédnutých videí: automaticky skryjte již zhlédnutá videa (od 34 % postupu) na domovské stránce, v Odběrech, na kanálech i v doporučeních.
+• Filtrování podle klíčových slov a názvů kanálů: skryjte videa, jejichž název nebo kanál odpovídá zadanému slovu či frázi.
+• Filtrování podle délky videa: nastavte minimální a/nebo maximální délku videa a vynechejte příliš krátké či dlouhé klipy. Filtry klíčových slov a délky ponechávají výsledky vyhledávání nedotčené.
 
-Můžete skrýt i sponzorované karty a bannery. Volitelné automatické přeskakování reklam je experimentální a nezaručuje přehrávání bez reklam.
+RYCHLOST PŘEHRÁVÁNÍ, KODEK (H.264) A DATOVÝ TOK
 
-Bez platby či registrace. Nastavení zůstává v prohlížeči, bez automatického sledování používání. Pokud odešlete zpětnou vazbu, zpráva a verze rozšíření se odešlou vývojáři přes PostHog. Historie prohlížení ani údaje účtu se nepřikládají.
+• Plynulý posuvník rychlosti přehrávání: nastavte rychlost běžných videí od 0.25× do 3× přímo v přehrávači.
+• Vynucení H.264 a blokování 60 fps: zablokujte VP9 a AV1 pro hardwarové dekódování H.264 (až 1080p) a omezte přehrávání na 30 fps — snížíte zatížení CPU, hluk ventilátoru i vybíjení baterie na starších nebo tenkých noteboocích.
+• Upřednostnění vylepšeného datového toku a zvýšení šířky pásma: upřednostněte YouTube Premium Enhanced Bitrate a zvyšte detekovanou šířku pásma přehrávače.
 
-Kód a podpora: https://github.com/lenadweb/yt-clean
+PŘEDVOLBY, ZKRATKY A SOUKROMÍ
+
+• Připravené předvolby: začněte s režimem Lehký, Vyvážený nebo Maximální — nebo si sestavte vlastní nastavení a kdykoli jej obnovte.
+• Okamžité přepnutí: kliknutím na ikonu na liště otevřete boční panel, případně stiskněte Ctrl+Shift+Y (Cmd+Shift+Y na Macu) pro zapnutí či vypnutí YouTube Clean.
+• Férový přístup k reklamám: skryjte sponzorované karty ve feedu a bannery YouTube. Experimentální automatické přeskakování reklam je dostupné jako samostatný přepínač (některé reklamy se mohou stále přehrát).
+• Soukromé, zdarma a open source: všechna nastavení zůstávají lokálně ve vašem prohlížeči bez jakéhokoli sledování. Zdrojový kód a podpora: https://github.com/lenadweb/yt-clean

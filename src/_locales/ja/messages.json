@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: ショートブロック・動画フィルター・再生設定"
+    "message": "YouTube Clean: ショート・おすすめ・コメント非表示＆自動吹き替えオフ"
   },
   "appDescription": {
-    "message": "ショートとおすすめを非表示にし、キーワードやチャンネル名で動画を絞り込み。自動吹き替えをオフにして、再生速度を調整できます。"
+    "message": "YouTubeを快適に：ショート、おすすめ、コメント、AI要約、視聴済み動画を非表示。自動吹き替えを元の音声に戻し、フィード絞り込みやH.264強制再生にも対応。"
   },
   "actionTitle": {
     "message": "YouTube Clean 設定"

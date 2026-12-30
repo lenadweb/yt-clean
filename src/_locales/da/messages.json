@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts-blokering, feedfiltre og videokontrol"
+    "message": "YouTube Clean: Skjul Shorts, anbefalinger, kommentarer & dubbing"
   },
   "appDescription": {
-    "message": "Bloker Shorts, skjul anbefalinger og filtrér efter ord eller kanal. Slå automatisk dubbing fra, og justér videohastigheden."
+    "message": "Forstyrrelsesfri YouTube: skjul Shorts, anbefalinger, kommentarer, AI og sete videoer. Stop auto-dub, filtrér feed og tving H.264."
   },
   "actionTitle": {
     "message": "Åbn YouTube-indstillinger"

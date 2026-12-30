@@ -1,34 +1,35 @@
-A YouTube Clean Shorts-blokkolót, videószűrőket és lejátszásvezérlést kínál egy ingyenes, nyílt forráskódú bővítményben. Állítsd vissza az eredeti címeket és hangot, csökkentsd a zavaró elemeket, és alakítsd a lejátszót leckékhez, útmutatókhoz vagy más videókhoz.
+Vedd vissza az irányítást az asztali YouTube felett. A YouTube Clean gyors, zavaró tényezőktől mentes lejátszóvá alakítja a YouTube-ot — rejtsd el a Shorts-videókat, az ajánlókat, a hozzászólásokat, az AI-összefoglalókat és a már látott videókat, kapcsold ki az automatikus szinkront és az automatikusan lefordított címeket, szűrd a hírfolyamot kulcsszó vagy hossz alapján, és kényszerítsd a H.264 lejátszást egyetlen átlátható oldalsó panelről.
 
-Amit módosíthatsz:
-- A Shorts-szakaszok és menüpont elrejtése. A közvetlen hivatkozások továbbra is elérhetők.
-- A videó melletti ajánlások, a hozzászólások, az élő csevegés és a záróképernyő kártyáinak elrejtése.
-- A megnézett videók, mixek, lejátszási listák és csak csatornatagoknak szóló videók elrejtése.
-- Szűrés a videócímben vagy csatornanévben szereplő szavak és a videó hossza alapján. Ezek a szűrők nem vonatkoznak a keresési találatokra.
-- Eredeti címek megjelenítése és az eredeti hangsáv kiválasztása automatikus szinkron helyett, ha elérhető.
-- Kisebb bélyegképek, tömör elrendezés és az egérrel indított előnézetek kikapcsolása.
-- Sebességállítás 0.25x és 3x között a normál videóoldalakon.
-- Oldalsó menüpontok elrejtése, vagy bejelentkezés után a Feliratkozások megnyitása a kezdőlap helyett.
+Akár algoritmikus elterelések nélkül szeretnél tanulni, akár leállítanád a videók automatikus szinkronizálását más nyelvre, vagy csökkentenéd a laptopod CPU-terhelését és akkumulátor-fogyasztását, a YouTube Clean pontos irányítást ad a YouTube felületének minden része felett.
 
-Kulcsszó-, csatornanév- és hosszszűrő
-Adj meg szavakat a címekből vagy csatornanevekből a megfelelő kártyák elrejtéséhez. Állíts be minimális és maximális hosszt; az élő adások és a nem olvasható hosszúságú kártyák láthatók maradnak. A szó- és hosszszűrők nem érintik a keresési találatokat, és nem tiltják a csatornafiókokat vagy közvetlen linkeket.
+SHORTS ÉS ZAVARÓ ELEMEK ELREJTÉSE
 
-Automatikus szinkron és címfordítás kikapcsolása
-Válaszd az eredeti hangsávot, ha elérhető, és állítsd vissza az eredeti címeket az automatikus fordítás helyett. Az opciók nem fordítanak tartalmat és nem hoznak létre hiányzó hangsávot.
+• YouTube Shorts eltávolítása mindenhonnan: rejtsd el a Shorts-polcokat a Kezdőlapon, a keresési találatok között és a csatornákon, valamint távolítsd el a Shorts menüpontot a navigációból. A közvetlen Shorts-linkek továbbra is működnek, amikor szükséged van rájuk.
+• Tiszta videóoldal és ajánlók: rejtsd el a lejátszó melletti ajánlott videókat, a hozzászólásokat, az élő csevegést, a záróképernyő-kártyákat, a termékeket és jegyeket, a műveletgombokat, a like/dislike számlálókat és a videóleírásokat.
+• AI-elemek elrejtése: távolítsd el a YouTube AI-összefoglalóit, a leírásokban megjelenő Gemini AI paneleket és a Kérdezés (Ask) gombot.
+• Tiszta hírfolyamok és navigáció: rejtsd el a Felfedezés, Felkapott, Hírek, Mixek és lejátszási listák, csak tagoknak szóló videók, rámutatásos előnézetek, csatornaelőzetesek, bannerek, szponzorált kártyák és egyedi oldalsáv-elemek megjelenítését.
+• Feliratkozások megnyitása a Kezdőlap helyett: bejelentkezve irányítsd át a Kezdőlapot és a YouTube logót közvetlenül a Feliratkozások oldalra — vagy kapcsold be a végtelen kezdőlapi hírfolyamot a YouTube alapértelmezett görgetési korlátjának feloldásához.
 
-Keresés, csatornák és leírások tisztítása
-Rejtsd el a keresés MI-összefoglalóit, a kapcsolódó kereséseket, csatornakártyákat és információs paneleket. Távolítsd el a nézetből a csatornaszalagokat és előzeteseket, termékeket és jegyeket. A leírásban állítsd az MI-összefoglaló, átirat, fejezetek, említett személyek és kapcsolódó videók láthatóságát. Az alkotó tartalma érintetlen marad.
+AUTOMATIKUS SZINKRON ÉS CÍMFORDÍTÁS LEÁLLÍTÁSA
 
-Tömör elrendezés, oldalmenü és végtelen görgetés
-Csökkentsd a bélyegképek méretét a kezdőlapon, keresésben és a lejátszó mellett. Rejtsd el az értesítéseket, hangkeresést, feltöltésgombot, Előzményeket vagy Megnézendő videókat. Az opcionális végtelen kezdőlapi folyam az Összes lapon tölt ajánlásokat, ha véget ér a lista. Bejelentkezve a Feliratkozásokkal is indíthatsz.
+• Eredeti hangsáv lejátszása: automatikusan visszaváltja az automatikusan szinkronizált videókat az alkotó eredeti hangsávjára (miközben manuálisan továbbra is választhatsz más sávot).
+• Eredeti videócímek megjelenítése: visszaállítja az alkotó eredeti címét a YouTube automatikusan lefordított címe helyett, közvetlenül a nyilvános youtube.com metaadatokból, külső szerverek nélkül.
 
-Sebesség, H.264 és képkockaszám
-Állítsd a sebességet 0.05x lépésekben a csúszkával. Kényszeríts H.264-et a VP9 és AV1 tiltásával, vagy tiltsd a 60 fps adatfolyamokat; ez csökkentheti az elérhető felbontásokat. Az Enhanced Bitrate Premiumot és megfelelő adatfolyamot igényel. Az automatikus lejátszás kapcsolójának elrejtése nem kapcsolja ki a következő videó automatikus indítását.
+OKOS HÍRFOLYAM-SZŰRŐK ÉS LÁTOTT VIDEÓK
 
-Kattints a bővítmény ikonjára az oldalsó panel megnyitásához. Indulj a kiegyensúlyozott beállításból, majd módosítsd az egyes opciókat. A főkapcsoló vagy a gyorsbillentyű be- és kikapcsolja a konfigurációdat. Az asztali webhelyen, Chrome-ban működik.
+• Már látott videók elrejtése: rejtsd el automatikusan a korábban megtekintett videókat (34%-os előrehaladástól) a Kezdőlapon, a Feliratkozásoknál, a csatornákon és az ajánlókban.
+• Szűrés kulcsszavak és csatornanevek alapján: rejtsd el azokat a videókat, amelyek címe vagy csatornaneve illeszkedik a megadott szavakra vagy kifejezésekre.
+• Szűrés videóhossz alapján: állíts be minimális és/vagy maximális időtartamot a túl rövid vagy túl hosszú videók kiszűréséhez. A kulcsszó- és időtartamszűrők nem érintik a keresési találatokat.
 
-A szponzorált kártyák és szalaghirdetések is elrejthetők. Az opcionális automatikus reklámátugrás kísérleti funkció, nem garantál reklámmentes lejátszást.
+LEJÁTSZÁSI SEBESSÉG, KODEK (H.264) ÉS BITRÁTA
 
-Fizetés és regisztráció nélkül. A beállítások a böngészőben maradnak, nincs automatikus használatkövetés. Ha visszajelzést küldesz, az üzenet és a bővítmény verziója a PostHogon keresztül jut el a fejlesztőhöz. Böngészési előzmények és fiókadatok nem kerülnek csatolásra.
+• Finom lejátszási sebesség csúszka: állítsd a normál videók sebességét 0.25× és 3× között közvetlenül a lejátszóban.
+• H.264 kényszerítése és 60 fps tiltása: tiltsd le a VP9 és AV1 kodekeket a hardveres H.264 dekódoláshoz (1080p-ig), és korlátozd a lejátszást 30 fps-re — csökkentve a CPU-terhelést, a ventilátorzajt és az akkumulátor merülését régebbi vagy vékony laptopokon.
+• Továbbfejlesztett bitráta és sávszélesség-növelés: részesítsd előnyben a YouTube Premium Enhanced Bitrate minőséget, és növeld a lejátszó által érzékelt sávszélességet.
 
-Forráskód és segítség: https://github.com/lenadweb/yt-clean
+ELŐBEÁLLÍTÁSOK, GYORSBILLENTYŰK ÉS ADATVÉDELEM
+
+• Kész előbeállítások: indulj az Enyhe, Kiegyensúlyozott vagy Maximális tisztítással — vagy állíts össze saját egyéni profilt, és állítsd vissza bármikor.
+• Azonnali ki- és bekapcsolás: kattints az eszköztár ikonjára az oldalsó panel megnyitásához, vagy nyomd meg a Ctrl+Shift+Y (Macen Cmd+Shift+Y) billentyűkombinációt a YouTube Clean kapcsolásához.
+• Őszinte hirdetéskezelés: rejtsd el a szponzorált hírfolyam-kártyákat és a YouTube bannereket. A kísérleti automatikus hirdetésátugrás külön kapcsolóként érhető el (egyes hirdetések továbbra is lejátszódhatnak).
+• Privát, ingyenes és nyílt forráskódú: minden beállítás helyben marad a böngésződben, követés nélkül. Forráskód és támogatás: https://github.com/lenadweb/yt-clean

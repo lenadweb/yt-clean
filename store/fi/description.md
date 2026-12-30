@@ -1,34 +1,35 @@
-YouTube Clean yhdistää Shorts-eston, videosuodattimet ja toiston hallinnan ilmaiseen avoimen lähdekoodin laajennukseen. Palauta alkuperäiset otsikot ja ääni, vähennä häiriöitä ja mukauta soitinta oppitunteja, ohjeita ja muita videoita varten.
+Ota YouTube takaisin hallintaasi tietokoneella. YouTube Clean muuttaa YouTuben nopeaksi ja häiriöttömäksi videosoittimeksi — piilota Shorts-videot, suositukset, kommentit, tekoälytiivistelmät ja katsotut videot, estä automaattinen dubbaus ja automaattisesti käännetyt otsikot, suodata syötettäsi avainsanojen tai keston mukaan ja pakota H.264-toisto yhdestä selkeästä selaimen sivupaneelista.
 
-Mitä voit muuttaa:
-- Piilota Shorts-osiot ja valikkokohta. Suorat linkit toimivat edelleen.
-- Piilota videon vieressä olevat suositukset, kommentit, livechat ja lopetusruudun kortit.
-- Piilota katsotut videot, miksaukset, soittolistat ja vain kanavan jäsenille tarkoitetut videot.
-- Suodata videon otsikon tai kanavan nimen sanojen ja videon keston mukaan. Nämä suodattimet eivät koske hakutuloksia.
-- Näytä alkuperäiset otsikot ja valitse alkuperäinen ääniraita automaattisen dubbauksen sijaan, kun se on saatavilla.
-- Käytä pienempiä pikkukuvia ja tiivistä asettelua sekä poista osoittimella käynnistyvät esikatselut käytöstä.
-- Säädä nopeutta välillä 0.25x–3x tavallisilla videosivuilla.
-- Piilota sivuvalikon kohtia tai avaa Tilaukset etusivun sijaan, kun olet kirjautunut sisään.
+Halusitpa opiskella ilman algoritmin aiheuttamia häiriöitä, estää YouTubea dubbaamasta videoita automaattisesti toiselle kielelle tai vähentää kannettavan tietokoneen suorittimen kuormitusta ja akun kulumista, YouTube Clean antaa sinulle tarkan hallinnan jokaiseen YouTuben käyttöliittymän osaan.
 
-Avainsana-, kanavanimi- ja kestosuodatin
-Lisää otsikoiden tai kanavanimien sanoja vastaavien korttien piilottamiseksi. Aseta vähimmäis- ja enimmäiskesto; suorat lähetykset ja kortit ilman luettavaa kestoa jäävät näkyviin. Sana- ja kestosuodattimet eivät koske hakutuloksia eivätkä estä kanavatilejä tai suoria linkkejä.
+PIILOTA SHORTS-VIDEOT JA HÄIRIÖTEKIJÄT
 
-Automaattisen dubbauksen ja otsikkokäännösten poisto
-Valitse alkuperäinen ääniraita, kun se on saatavilla, ja palauta alkuperäiset otsikot automaattisten käännösten sijaan. Valinnat eivät käännä sisältöä tai lisää puuttuvia ääniraitoja.
+• Poista YouTube Shorts kaikkialta: Piilota Shorts-hyllyt etusivulta, hakutuloksista ja kanavilta sekä poista Shorts navigointivalikosta. Suorat linkit Shorts-videoihin toimivat edelleen aina tarvittaessa.
+• Selkeä katselusivu ja suositukset: Piilota soittimen vieressä olevat suositellut videot, kommentit, live-chat, lopetuskortit, oheistuotteet ja liput, toimintopainikkeet, tykkäyslaskurit ja videoiden kuvaukset.
+• Piilota tekoälysotku: Poista YouTuben AI-tiivistelmät, Gemini AI -paneelit kuvauksista sekä Kysy (Ask) -painike.
+• Puhtaat syötteet ja navigointi: Piilota Tutki, Trendaavat, Uutiset, Miksaukset ja soittolistat, vain jäsenille tarkoitetut videot, hiiren osoittimen esikatselut, kanavatrailerit, bannerit, sponsoroidut kortit sekä yksittäiset sivupalkin valikkokohdat.
+• Avaa Tilaukset etusivun sijaan: Ohjaa etusivu ja YouTube-logo suoraan Tilaukset-syötteeseen ollessasi kirjautuneena — tai ota käyttöön Loputon etusivusyöte selataksesi YouTuben oletusrajan ohi.
 
-Haun, kanavasivujen ja kuvausten siistiminen
-Piilota haun tekoäly-yhteenvedot, liittyvät haut, kanavakortit ja tietopaneelit. Poista näkyvistä kanavabannerit ja trailerit, tuotteet ja liput. Valitse kuvauksesta tekoäly-yhteenvedon, tekstiversion, lukujen, mainittujen henkilöiden ja liittyvien videoiden näkyvyys. Tekijän sisältö säilyy.
+ESTÄ AUTOMAATTINEN DUBBAUS JA KÄÄNNETYT OTSIKOT
 
-Tiivis syöte, sivuvalikko ja loputon vieritys
-Pienennä pikkukuvia etusivulla, haussa ja soittimen vieressä. Piilota ilmoitukset, puhehaku, latauspainike, Historia tai Katso myöhemmin valikosta. Valinnainen loputon etusivusyöte lataa suosituksia Kaikki-välilehdellä listan päättyessä. Kirjautuneena voit aloittaa Tilauksista.
+• Toista alkuperäinen ääniraita: Vaihtaa automaattisesti dubatut videot takaisin tekijän alkuperäiselle ääniraidalle (sallien silti toisen ääniraidan valitsemisen manuaalisesti).
+• Näytä alkuperäiset videoiden otsikot: Palauttaa tekijän alkuperäisen otsikon YouTuben automaattisesti käännetyn otsikon sijaan suoraan julkisista youtube.com-metatiedoista ilman kolmannen osapuolen palvelimia.
 
-Nopeus, H.264 ja kuvataajuus
-Säädä nopeutta 0.05x askelin soittimen liukusäätimellä. Pakota H.264 estämällä VP9 ja AV1 tai estä 60 fps -virrat; saatavilla olevat tarkkuudet voivat vähentyä. Enhanced Bitrate vaatii Premiumin ja sopivan virran. Automaattisen toiston kytkimen piilottaminen ei estä seuraavan videon automaattista käynnistystä.
+ÄLYKKÄÄT SYÖTESUODATTIMET JA KATSOTUT VIDEOT
 
-Avaa sivupaneeli laajennuksen kuvakkeesta. Aloita tasapainoisesta esiasetuksesta ja muokkaa yksittäisiä valintoja. Pääkytkin tai pikanäppäin ottaa määrityksesi käyttöön tai pois käytöstä. Toimii Chromen työpöytäversiossa sivustolla.
+• Piilota katsotut videot: Piilota automaattisesti jo katsomasi videot (alkaen 34 % edistymisestä) etusivulla, Tilauksissa, kanavilla ja suosituksissa.
+• Suodata avainsanojen ja kanavien nimien mukaan: Piilota videot, joiden otsikko tai kanavan nimi vastaa lisäämääsi sanaa tai ilmaisua.
+• Suodata videon keston mukaan: Aseta vähimmäis- ja/tai enimmäispituus ohittaaksesi liian lyhyet tai pitkät videot. Avainsana- ja kestosuodattimet jättävät hakutulokset koskemattomiksi.
 
-Voit piilottaa myös sponsoroidut kortit ja mainospalkit. Valinnainen automaattinen mainosten ohitus on kokeellinen eikä takaa mainoksetonta toistoa.
+TOISTONOPEUS, KOODEKKI (H.264) JA BITTINOPEUS
 
-Ei maksuja tai rekisteröitymistä. Asetukset säilyvät selaimessa ilman automaattista käytön seurantaa. Jos lähetät palautetta, viestisi ja laajennuksen versio lähetetään kehittäjälle PostHogin kautta. Selaushistoriaa tai tilitietoja ei liitetä mukaan.
+• Sulava toistonopeuden liukusäädin: Säädä tavallisten videoiden toistonopeutta 0,25×–3× suoraan soittimessa.
+• Pakota H.264 ja estä 60 fps: Estä VP9 ja AV1 pakottaaksesi laitteistopuretun H.264-toiston (enintään 1080p) ja rajoita kuvataajuus 30 fps:ään — vähentäen suorittimen kuormitusta, tuulettimen melua ja akun kulumista vanhemmilla tai ohuilla kannettavilla.
+• Suosi parannettua bittinopeutta ja kaistanleveyden tehostusta: Suosi YouTube Premiumin parannettua bittinopeutta (Enhanced Bitrate) ja tehosta soittimen havaitsemaa kaistanleveyttä.
 
-Lähdekoodi ja tuki: https://github.com/lenadweb/yt-clean
+ESIASETUKSET, PIKAKOMENNOT JA YKSITYISYYS
+
+• Valmiit esiasetukset: Aloita Kevyt-, Tasapainoinen- tai Maksimisiivous-asetuksella — tai luo oma mukautettu kokoonpanosi ja palauta oletukset milloin tahansa.
+• Välitön päälle/pois-kytkin: Avaa sivupaneeli napsauttamalla työkalupalkin kuvaketta tai kytke YouTube Clean päälle tai pois painamalla Ctrl+Shift+Y (Macilla Cmd+Shift+Y).
+• Rehellinen mainosten hallinta: Piilota sponsoroidut syötekortit ja YouTube-bannerit. Kokeellinen mainosten automaattinen ohitus on saatavilla erillisenä valintana (osa mainoksista saattaa silti näkyä).
+• Yksityinen, ilmainen ja avoin lähdekoodi: Kaikki asetukset pysyvät paikallisesti selaimessasi ilman seurantaa. Lähdekoodi ja tuki: https://github.com/lenadweb/yt-clean

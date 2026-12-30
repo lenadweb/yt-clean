@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: חוסם Shorts, מסנני פיד ובקרת וידאו"
+    "message": "YouTube Clean: הסתרת Shorts, המלצות, תגובות ודיבוב אוטומטי"
   },
   "appDescription": {
-    "message": "חסמו Shorts, הסתירו המלצות וסננו לפי מילה או ערוץ. כבו דיבוב אוטומטי ושנו את מהירות הניגון."
+    "message": "YouTube ללא הסחות: הסתירו Shorts, המלצות, תגובות, AI וסרטונים שנצפו. בטלו דיבוב אוטומטי, סננו פידים וכפו H.264."
   },
   "actionTitle": {
     "message": "פתיחת הגדרות YouTube"

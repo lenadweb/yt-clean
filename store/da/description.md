@@ -1,34 +1,35 @@
-YouTube Clean samler Shorts-blokering, videofiltre og afspilningskontrol i en gratis udvidelse med åben kildekode. Gendan originale titler og lyd, fjern forstyrrelser og tilpas afspilleren til undervisning, vejledninger og andre videoer.
+Tag kontrollen tilbage over YouTube på computeren. YouTube Clean forvandler YouTube til en hurtig, forstyrrelsesfri afspiller — skjul Shorts, anbefalinger, kommentarer, AI-resuméer og sete videoer, slå automatisk dubbing og automatisk oversatte titler fra, filtrér dit feed efter søgeord eller varighed, og tving H.264-afspilning fra ét overskueligt sidepanel i browseren.
 
-Det kan du ændre:
-- Skjul Shorts-sektioner og menupunktet. Direkte links er stadig tilgængelige.
-- Skjul anbefalinger ved siden af videoen, kommentarer, livechat og slutskærmskort.
-- Skjul sete videoer, mix, playlister og videoer kun for kanalmedlemmer.
-- Filtrér efter ord i videotitler eller kanalnavne og efter videolængde. Disse filtre gælder ikke søgeresultater.
-- Vis originale titler, og vælg det originale lydspor frem for automatisk dubbing, når det er tilgængeligt.
-- Brug mindre miniaturebilleder, et kompakt layout og slå forhåndsvisning ved markør fra.
-- Justér hastigheden fra 0.25x til 3x på almindelige videosider.
-- Skjul punkter i sidemenuen, eller åbn Abonnementer i stedet for Start, når du er logget ind.
+Uanset om du vil studere uden algoritmiske forstyrrelser, stoppe YouTube fra automatisk at dubbe videoer til et andet sprog eller reducere din bærbare computers CPU-belastning og batteriforbrug, giver YouTube Clean dig fuld og præcis kontrol over hele YouTube-grænsefladen.
 
-Filter efter søgeord, kanalnavn og længde
-Tilføj ord fra titler eller kanalnavne for at skjule matchende kort. Indstil minimums- og maksimumslængde; livestreams og kort uden læsbar varighed forbliver synlige. Ord- og længdefiltre gælder ikke søgeresultater og blokerer hverken kanalkonti eller direkte links.
+SKJUL SHORTS OG FORSTYRRELSER
 
-Slå automatisk dubbing og titeloversættelse fra
-Vælg det originale lydspor, når det findes, og gendan originale titler frem for automatiske oversættelser. Valgene oversætter ikke indhold og tilføjer ikke manglende lydspor.
+• Fjern YouTube Shorts overalt: Skjul Shorts-sektioner på forsiden, i søgeresultater og på kanaler, og fjern Shorts fra navigationsmenuen. Direkte links til Shorts virker stadig, når du har brug for dem.
+• Ren afspilningsside og anbefalinger: Skjul anbefalede videoer ved siden af afspilleren, kommentarer, livechat, slutskærmskort, merchandise og billetter, handlingsknapper, like/dislike-tællere og videobeskrivelser.
+• Skjul AI-støj: Fjern YouTubes AI-resuméer, Gemini AI-paneler i beskrivelser og knappen Spørg (Ask).
+• Rene feeds og ren navigation: Skjul Udforsk, Populært, Nyheder, Mix og playlister, videoer kun for medlemmer, automatisk forhåndsvisning ved hover, kanaltrailere, bannere, sponsorerede kort og enkelte menupunkter i sidebjælken.
+• Åbn Abonnementer i stedet for Forsiden: Omdiriger forsiden og YouTube-logoet direkte til dit Abonnementer-feed, når du er logget ind — eller aktivér Uendeligt forsidefeed for at rulle forbi YouTubes standardgrænse.
 
-Ryd søgning, kanalsider og beskrivelser
-Skjul AI-resuméer i søgning, relaterede søgninger, kanalkort og informationspaneler. Fjern kanalbannere og trailere, produkter og billetter fra visningen. Vælg i beskrivelsen, om AI-resumé, transskription, kapitler, nævnte personer og relaterede videoer skal vises. Skaberens indhold bevares.
+STOP AUTOMATISK DUBBING OG OVERSATTE TITLER
 
-Kompakt feed, sidemenu og endeløs rulning
-Gør miniaturebilleder mindre på Start, i søgning og ved afspilleren. Skjul notifikationer, stemmesøgning, uploadknap, Historik eller Se senere i menuen. Valgfrit endeløst startfeed indlæser anbefalinger på fanen Alle, når listen slutter. Når du er logget ind, kan du begynde med Abonnementer.
+• Afspil originalt lydspor: Skifter automatisk dubbing-videoer tilbage til skaberens oprindelige lydspor (mens du stadig kan vælge et andet lydspor manuelt).
+• Vis originale videotitler: Gendanner skaberens originale titel i stedet for YouTubes automatisk oversatte titel, hentet direkte fra offentlige metadata på youtube.com uden tredjepartsservere.
 
-Hastighed, H.264 og billedfrekvens
-Justér hastigheden i trin på 0.05x med afspillerens skyder. Tving H.264 ved at blokere VP9 og AV1, eller bloker 60-fps-streams; tilgængelige opløsninger kan blive begrænset. Enhanced Bitrate kræver Premium og en passende stream. At skjule autoplaykontakten slår ikke automatisk start af næste video fra.
+SMARTE FEEDFILTRE OG SETE VIDEOER
 
-Klik på udvidelsens ikon for at åbne sidepanelet. Start med den afbalancerede forudindstilling, og tilpas hver mulighed. Hovedkontakten eller tastaturgenvejen slår din opsætning til eller fra. Virker på computerudgaven af webstedet i Chrome.
+• Skjul sete videoer: Skjul automatisk videoer, du allerede har set (fra 34 % afspilning) på forsiden, i Abonnementer, på kanaler og i anbefalinger.
+• Filtrér efter nøgleord og kanalnavne: Skjul videoer, hvis titel eller kanalnavn matcher ord eller sætninger, du tilføjer.
+• Filtrér efter videovarighed: Indstil en minimums- og/eller maksimumslængde for at springe klip over, der er for korte eller for lange. Nøgleords- og varighedsfiltre lader søgeresultater være urørte.
 
-Du kan også skjule sponsorerede kort og bannere. Automatisk reklamespring er valgfrit og eksperimentelt og garanterer ikke reklamefri afspilning.
+AFSPILNINGSHASTIGHED, CODEC (H.264) OG BITRATE
 
-Ingen betaling eller konto kræves. Indstillinger gemmes i browseren uden automatisk registrering af brug. Sender du feedback, modtager udvikleren din besked og udvidelsens version via PostHog. Browserhistorik og kontooplysninger vedhæftes ikke.
+• Jævn skyder til afspilningshastighed: Justér normal videohastighed fra 0,25× til 3× direkte i afspilleren.
+• Tving H.264 og blokér 60 fps: Blokér VP9 og AV1 for at tvinge hardwareafkodet H.264 (op til 1080p) og begræns afspilningen til 30 fps — hvilket reducerer CPU-belastning, blæserstøj og batteriforbrug på ældre eller tynde bærbare.
+• Foretræk udvidet bitrate og båndbreddeboost: Foretræk YouTube Premium Enhanced Bitrate og øg afspillerens registrerede båndbredde.
 
-Kildekode og hjælp: https://github.com/lenadweb/yt-clean
+FORUDINDSTILLINGER, GENVEJE OG PRIVATLIV
+
+• Klar-til-brug forudindstillinger: Start med Let, Balanceret eller Maksimal oprydning — eller lav din egen tilpassede opsætning og nulstil når som helst.
+• Hurtig til/fra-skift: Klik på ikonet i værktøjslinjen for at åbne sidepanelet, eller tryk på Ctrl+Shift+Y (Cmd+Shift+Y på Mac) for at slå YouTube Clean til eller fra.
+• Ærlig annoncehåndtering: Skjul sponsorerede feedkort og YouTube-bannere. Eksperimentel automatisk spring-over af annoncer findes som en separat indstilling (visse annoncer kan stadig blive vist).
+• Privat, gratis og open source: Alle indstillinger gemmes lokalt i din browser uden sporing. Kildekode og support: https://github.com/lenadweb/yt-clean

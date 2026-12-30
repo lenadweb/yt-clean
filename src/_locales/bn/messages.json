@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts ব্লকার, ভিডিও ফিল্টার ও প্লেব্যাক নিয়ন্ত্রণ"
+    "message": "YouTube Clean: Shorts, সাজেশন, মন্তব্য ও অটো-ডাব লুকান"
   },
   "appDescription": {
-    "message": "Shorts ও সাজেশন লুকান। শব্দ বা চ্যানেল দিয়ে ভিডিও ফিল্টার করুন, অটো-ডাবিং বন্ধ করুন এবং চালানোর গতি বদলান।"
+    "message": "মনোযোগী YouTube: Shorts, সাজেশন, মন্তব্য, AI ও দেখা ভিডিও লুকান। অটো-ডাব বন্ধ করুন, ফিড ফিল্টার করুন ও H.264 চালান।"
   },
   "actionTitle": {
     "message": "YouTube সেটিংস খুলুন"

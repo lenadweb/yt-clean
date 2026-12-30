@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: blokovanie Shorts, filtre a ovládanie videa"
+    "message": "YouTube Clean: skrytie Shorts, odporúčaní, komentárov a autodabingu"
   },
   "appDescription": {
-    "message": "Blokujte Shorts, skryte odporúčania a filtrujte podľa slov či kanála. Vypnite automatický dabing a meňte rýchlosť videa."
+    "message": "YouTube bez rušenia: skryte Shorts, odporúčania, komentáre, AI a pozreté videá. Pôvodný zvuk, filtre obsahu a vynútenie H.264."
   },
   "actionTitle": {
     "message": "Otvoriť nastavenia YouTube"

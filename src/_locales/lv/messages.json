@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts bloķēšana, filtri un video vadība"
+    "message": "YouTube Clean: Slēpiet Shorts, ieteikumus, komentārus un dublēšanu"
   },
   "appDescription": {
-    "message": "Bloķējiet Shorts, slēpiet ieteikumus, filtrējiet pēc vārda vai kanāla. Izslēdziet automātisko dublēšanu un mainiet video ātrumu."
+    "message": "YouTube bez traucēkļiem: slēpiet Shorts, ieteikumus, komentārus, MI un skatītos video. Oriģinālskaņa, plūsmas filtri un H.264."
   },
   "actionTitle": {
     "message": "Atvērt YouTube iestatījumus"

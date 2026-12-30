@@ -1,34 +1,35 @@
-YouTube Clean unisce un blocco Shorts, filtri video e controlli di riproduzione in un’estensione gratuita e open source. Riduci le distrazioni del feed, recupera titoli e audio originali e adatta il lettore a lezioni, tutorial e altri video.
+Riprendi il controllo di YouTube su desktop. YouTube Clean trasforma YouTube in un player veloce e privo di distrazioni: nascondi Shorts, video consigliati, commenti, riepiloghi IA e video già visti, disattiva il doppiaggio automatico e i titoli tradotti automaticamente, filtra il feed per parola chiave o durata e forza la riproduzione in H.264 da un pannello laterale pulito.
 
-Cosa puoi modificare:
-- Nascondere le sezioni Shorts e la voce del menu. I link diretti restano accessibili.
-- Nascondere consigli accanto al video, commenti, chat dal vivo e schede della schermata finale.
-- Nascondere video già visti, mix, playlist e video riservati agli abbonati al canale.
-- Filtrare per parole nel titolo o nel nome del canale e per durata. Questi filtri non si applicano ai risultati di ricerca.
-- Mostrare i titoli originali e scegliere la traccia audio originale invece del doppiaggio automatico, se disponibile.
-- Usare miniature più piccole, un layout compatto e disattivare le anteprime al passaggio del mouse.
-- Regolare la velocità da 0.25x a 3x nelle pagine dei video normali.
-- Nascondere voci della barra laterale o aprire Iscrizioni invece di Home dopo l’accesso.
+Che tu voglia studiare senza finire nei vortici dell'algoritmo, impedire a YouTube di doppiare automaticamente i video in un'altra lingua o ridurre l'uso della CPU e il consumo della batteria sul portatile, YouTube Clean ti offre un controllo preciso su ogni parte dell'interfaccia di YouTube.
 
-Filtro per parole chiave, canali e durata
-Aggiungi parole dei titoli o dei nomi dei canali per nascondere le schede corrispondenti. Imposta durata minima e massima; dirette e schede senza durata leggibile restano visibili. I filtri per parole e durata escludono i risultati di ricerca e non bloccano gli account dei canali o i link diretti.
+NASCONDI SHORTS E DISTRAZIONI
 
-Disattivare doppiaggio automatico e traduzione dei titoli
-Scegli la traccia originale quando disponibile e ripristina i titoli originali al posto di quelli tradotti automaticamente. Le opzioni non traducono contenuti né creano tracce audio mancanti.
+• Rimuovi YouTube Shorts ovunque: Nascondi le sezioni Shorts nella Home, nei risultati di ricerca e nei canali, e rimuovi Shorts dal menu di navigazione. I link diretti agli Shorts continuano a funzionare quando ti servono.
+• Pagina di riproduzione e consigliati puliti: Nascondi i video consigliati accanto al player, i commenti, la chat dal vivo, le schermate finali, merch e biglietti, i pulsanti di azione, i contatori Mi piace/Non mi piace e le descrizioni dei video.
+• Nascondi gli elementi IA: Rimuovi i riepiloghi IA di YouTube, i pannelli Gemini IA nelle descrizioni e il pulsante Chiedi.
+• Feed e navigazione essenziali: Nascondi Esplora, Tendenze, Notizie, Mix e playlist, video solo per abbonati, anteprime automatiche al passaggio del mouse, trailer dei canali, banner, schede sponsorizzate e singole voci del menu laterale.
+• Apri Iscrizioni invece della Home: Reindirizza la Home e il logo di YouTube direttamente al feed Iscrizioni quando hai effettuato l'accesso — oppure attiva il feed Home infinito per continuare a scorrere oltre il limite predefinito di YouTube.
 
-Pulire ricerca, canali e descrizioni
-Nascondi riepiloghi IA della ricerca, ricerche correlate, schede dei canali e pannelli informativi. Rimuovi banner e trailer dei canali, prodotti e biglietti. Nella descrizione scegli se mostrare il riepilogo IA, la trascrizione, i capitoli, le persone citate e i video correlati. I contenuti del creatore restano intatti.
+STOP AL DOPPIAGGIO AUTOMATICO E AI TITOLI TRADOTTI
 
-Feed compatto, menu laterale e scorrimento infinito
-Riduci le miniature in Home, nella ricerca e accanto al lettore. Togli notifiche, ricerca vocale, pulsante di caricamento, Cronologia o Guarda più tardi dal menu. Il feed Home infinito è facoltativo: carica consigli nella scheda Tutti quando la lista termina. Dopo l’accesso puoi iniziare da Iscrizioni.
+• Riproduci traccia audio originale: Riporta automaticamente i video doppiati sulla traccia audio originale del creator (lasciandoti comunque scegliere manualmente un'altra traccia).
+• Mostra titoli originali dei video: Ripristina il titolo originale del creator al posto del titolo tradotto automaticamente da YouTube, recuperato direttamente dai metadati pubblici di youtube.com senza server di terze parti.
 
-Velocità, H.264 e frequenza dei fotogrammi
-Regola la velocità in passi di 0.05x con il cursore del lettore. Forza H.264 bloccando VP9 e AV1 o blocca i flussi a 60 fps; le risoluzioni disponibili possono diminuire. Enhanced Bitrate richiede Premium e un flusso compatibile. Nascondere il pulsante di riproduzione automatica non disattiva l’avvio automatico del video successivo.
+FILTRI INTELLIGENTI E VIDEO GIÀ VISTI
 
-Fai clic sull’icona dell’estensione per aprire il pannello laterale. Parti dalla configurazione bilanciata e modifica le singole opzioni. L’interruttore generale e la scorciatoia da tastiera attivano o disattivano la tua configurazione. Funziona sul sito desktop in Chrome.
+• Nascondi video già visti: Nascondi automaticamente i video che hai già guardato (a partire dal 34% di avanzamento) su Home, Iscrizioni, canali e consigliati.
+• Filtra per parole chiave e nomi di canali: Nascondi i video il cui titolo o nome del canale contiene le parole o frasi che aggiungi.
+• Filtra per durata del video: Imposta una durata minima e/o massima per saltare clip troppo brevi o troppo lunghe. I filtri per parole chiave e durata lasciano intatti i risultati di ricerca.
 
-Puoi anche nascondere schede sponsorizzate e banner. Il salto automatico degli annunci è facoltativo e sperimentale: non garantisce una riproduzione senza pubblicità.
+VELOCITÀ, CODEC (H.264) E BITRATE
 
-Senza pagamenti né registrazione. Le impostazioni restano nel browser, senza monitoraggio automatico dell’utilizzo. Se invii un feedback, il messaggio e la versione dell’estensione vengono trasmessi allo sviluppatore tramite PostHog. Non vengono allegati cronologia di navigazione o dati dell’account.
+• Cursore fluido per la velocità: Regola la velocità dei video normali da 0,25× a 3× direttamente nel player.
+• Forza H.264 e blocca 60 fps: Blocca VP9 e AV1 per forzare la decodifica hardware H.264 (fino a 1080p) e limita la riproduzione a 30 fps — riducendo carico CPU, rumore delle ventole e consumo della batteria su portatili sottili o meno recenti.
+• Preferisci Bitrate migliorato e boost banda: Dai priorità al Bitrate migliorato di YouTube Premium (Enhanced Bitrate) e aumenta la larghezza di banda rilevata dal player.
 
-Codice e assistenza: https://github.com/lenadweb/yt-clean
+PRESET, SCORCIATOIE E PRIVACY
+
+• Preset pronti all'uso: Inizia con Leggero, Bilanciato o Massimo — oppure crea la tua configurazione personalizzata e ripristinala in qualsiasi momento.
+• Attivazione istantanea: Clicca sull'icona nella barra degli strumenti per aprire il pannello laterale, oppure premi Ctrl+Maiusc+Y (Cmd+Shift+Y su Mac) per attivare o disattivare YouTube Clean.
+• Gestione trasparente degli annunci: Nascondi le schede sponsorizzate nel feed e i banner di YouTube. Lo skip automatico sperimentale degli annunci è disponibile come opzione separata (alcuni annunci potrebbero comunque essere riprodotti).
+• Privato, gratuito e open source: Tutte le impostazioni restano in locale nel tuo browser, senza tracciamento. Codice sorgente e supporto: https://github.com/lenadweb/yt-clean

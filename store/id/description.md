@@ -1,34 +1,35 @@
-YouTube Clean memadukan pemblokir Shorts, filter video, dan kontrol pemutaran dalam ekstensi gratis bersumber terbuka. Pulihkan judul dan audio asli, kurangi gangguan, dan sesuaikan pemutar untuk pelajaran, tutorial, atau video lainnya.
+Ambil kembali kendali penuh atas YouTube di desktop. YouTube Clean mengubah YouTube menjadi pemutar video yang cepat dan bebas gangguan — sembunyikan Shorts, video rekomendasi, komentar, ringkasan AI, dan video yang sudah ditonton, matikan dubbing otomatis (auto-dub) dan judul terjemahan otomatis, filter beranda berdasarkan kata kunci atau durasi, serta paksa pemutaran H.264 dari satu panel samping browser yang bersih.
 
-Yang dapat Anda ubah:
-- Sembunyikan bagian Shorts dan entri menunya. Tautan langsung tetap bisa dibuka.
-- Sembunyikan rekomendasi di samping video, komentar, live chat, dan kartu layar akhir.
-- Sembunyikan video yang sudah ditonton, mix, playlist, dan video khusus anggota channel.
-- Filter berdasarkan kata dalam judul video atau nama channel, serta durasi. Filter ini tidak berlaku untuk hasil penelusuran.
-- Tampilkan judul asli dan pilih trek audio asli sebagai pengganti sulih suara otomatis, jika tersedia.
-- Gunakan thumbnail lebih kecil, tata letak ringkas, dan nonaktifkan pratinjau saat kursor diarahkan.
-- Atur kecepatan dari 0.25x hingga 3x pada halaman video biasa.
-- Sembunyikan item menu samping atau buka Subscription alih-alih Beranda saat login.
+Baik saat Anda ingin belajar tanpa terjebak pusaran algoritma rekomendasi, menghentikan YouTube mendubbing video secara otomatis ke bahasa lain, maupun mengurangi beban CPU dan konsumsi baterai laptop, YouTube Clean memberi Anda kendali terperinci atas setiap bagian antarmuka YouTube.
 
-Filter kata kunci, nama channel, dan durasi
-Tambahkan kata dari judul atau nama channel untuk menyembunyikan kartu yang cocok. Atur durasi minimum dan maksimum; siaran langsung dan kartu tanpa durasi terbaca tetap terlihat. Filter kata dan durasi tidak berlaku untuk hasil penelusuran dan tidak memblokir akun channel atau tautan langsung.
+SEMBUNYIKAN SHORTS & GANGGUAN
 
-Matikan sulih suara otomatis dan terjemahan judul
-Pilih trek asli jika tersedia dan tampilkan kembali judul asli sebagai ganti terjemahan otomatis. Opsi ini tidak menerjemahkan konten atau menambahkan trek yang tidak tersedia.
+• Hapus YouTube Shorts di Mana Saja: Sembunyikan rak Shorts di Beranda, hasil pencarian, halaman channel, serta hapus Shorts dari menu navigasi. Tautan langsung ke Shorts tetap berfungsi normal kapan pun Anda membutuhkannya.
+• Bersihkan Halaman Tonton & Rekomendasi: Sembunyikan video rekomendasi di samping pemutar, kolom komentar, live chat, kartu layar akhir, merchandise & tiket, tombol aksi, jumlah suka/tidak suka, dan deskripsi video.
+• Sembunyikan Elemen AI yang Mengganggu: Hapus ringkasan AI YouTube, panel Gemini AI di deskripsi, dan tombol Tanya (Ask).
+• Bersihkan Feed & Navigasi: Sembunyikan Eksplorasi, Trending, Berita, Mix & Playlist, video khusus pelanggan (members-only), pratinjau otomatis saat kursor diarahkan, trailer channel, banner promosi, kartu bersponsor, hingga item menu sidebar satu per satu.
+• Buka Subscription Alih-alih Beranda: Arahkan halaman Beranda dan logo YouTube langsung ke feed Subscription saat sudah masuk — atau aktifkan Endless Home Feed untuk terus menggulir melampaui batas feed bawaan YouTube.
 
-Rapikan penelusuran, channel, dan deskripsi
-Sembunyikan ringkasan AI dalam penelusuran, penelusuran terkait, kartu channel, dan panel informasi. Sembunyikan banner dan trailer channel, produk, serta tiket. Pilih apakah ringkasan AI, transkrip, bab, orang yang disebut, dan video terkait ditampilkan dalam deskripsi. Konten kreator tetap utuh.
+HENTIKAN AUTO-DUB & JUDUL TERJEMAHAN OTOMATIS YOUTUBE
 
-Feed ringkas, menu samping, dan gulir tanpa akhir
-Perkecil thumbnail di Beranda, penelusuran, dan samping pemutar. Sembunyikan notifikasi, penelusuran suara, tombol upload, Histori, atau Tonton nanti. Opsi feed Beranda tanpa akhir memuat rekomendasi di tab Semua saat daftar habis. Setelah login, Anda bisa memulai dari Subscription.
+• Putar Trek Audio Asli: Secara otomatis mengembalikan video yang di-dubbing otomatis ke trek audio asli kreator (tetap memberi Anda kebebasan memilih trek lain secara manual).
+• Tampilkan Judul Video Asli: Mengembalikan judul asli dari kreator alih-alih judul hasil terjemahan otomatis YouTube, diambil langsung dari metadata publik youtube.com tanpa server pihak ketiga.
 
-Kecepatan, H.264, dan kecepatan bingkai
-Atur kecepatan dengan penggeser dalam langkah 0.05x. Paksa H.264 dengan memblokir VP9 dan AV1 atau blokir stream 60 fps; resolusi yang tersedia bisa berkurang. Enhanced Bitrate memerlukan Premium dan stream yang sesuai. Menyembunyikan tombol putar otomatis tidak menonaktifkan pemutaran video berikutnya secara otomatis.
+FILTER FEED PINTAR & VIDEO YANG SUDAH DITONTON
 
-Klik ikon ekstensi untuk membuka panel samping. Mulai dengan preset seimbang, lalu sesuaikan setiap opsi. Sakelar utama atau pintasan keyboard mengaktifkan dan menonaktifkan konfigurasi Anda. Berfungsi di situs desktop dalam Chrome.
+• Sembunyikan Video yang Sudah Ditonton: Secara otomatis menyembunyikan video yang sudah Anda tonton (mulai dari progres 34%) di Beranda, Subscription, halaman channel, dan daftar rekomendasi.
+• Filter Berdasarkan Kata Kunci & Nama Channel: Sembunyikan video yang judul atau nama channel-nya cocok dengan kata atau frasa apa pun yang Anda tambahkan.
+• Filter Berdasarkan Durasi Video: Atur durasi minimum dan/atau maksimum untuk melewati klip yang terlalu pendek atau video yang terlalu panjang. Filter kata kunci dan durasi tidak memengaruhi hasil pencarian.
 
-Anda juga dapat menyembunyikan kartu bersponsor dan banner. Opsi melewati iklan secara otomatis bersifat eksperimental dan tidak menjamin pemutaran bebas iklan.
+KECEPATAN PUTAR, CODEC (H.264) & KONTROL BITRATE
 
-Tanpa biaya atau akun. Setelan disimpan di browser, tanpa pelacakan penggunaan otomatis. Jika Anda mengirim masukan, pesan dan versi ekstensi dikirim ke pengembang melalui PostHog. Riwayat penjelajahan dan detail akun tidak dilampirkan.
+• Slider Kecepatan Putar yang Halus: Atur kecepatan video biasa dari 0.25× hingga 3× langsung di pemutar video.
+• Paksa H.264 & Blokir 60 fps: Blokir VP9 dan AV1 untuk memaksa H.264 dengan akselerasi perangkat keras (hingga 1080p) serta membatasi pemutaran di 30 fps — mengurangi beban CPU, suara kipas, dan boros baterai pada laptop lama atau tipis.
+• Utamakan Enhanced Bitrate & Boost Bandwidth: Prioritaskan YouTube Premium Enhanced Bitrate dan tingkatkan bandwidth yang terdeteksi oleh pemutar.
 
-Kode dan bantuan: https://github.com/lenadweb/yt-clean
+PRESET, PINTASAN & PRIVASI
+
+• Preset Siap Pakai: Mulai dengan pembersihan Ringan (Light), Seimbang (Balanced), atau Maksimal (Maximum) — atau buat konfigurasi Kustom (Custom) sendiri dan atur ulang kapan saja.
+• Aktif/Nonaktif Instan: Klik ikon di bilah alat untuk membuka panel samping, atau tekan Ctrl+Shift+Y (Cmd+Shift+Y di Mac) untuk menyalakan atau mematikan YouTube Clean seketika.
+• Penanganan Iklan yang Jujur: Sembunyikan kartu feed bersponsor dan banner YouTube. Fitur lewati iklan otomatis eksperimental tersedia sebagai sakelar terpisah (sebagian iklan mungkin tetap diputar).
+• Privat, Gratis & Sumber Terbuka: Semua pengaturan tersimpan secara lokal di browser Anda tanpa pelacakan. Kode sumber dan dukungan: https://github.com/lenadweb/yt-clean

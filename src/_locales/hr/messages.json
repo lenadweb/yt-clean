@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: blokiranje Shortsa, filtri i kontrole videa"
+    "message": "YouTube Clean: sakrij Shorts, preporuke, komentare i auto-sinkronizaciju"
   },
   "appDescription": {
-    "message": "Blokirajte Shorts, sakrijte preporuke i filtrirajte po riječi ili kanalu. Isključite automatsku sinkronizaciju i mijenjajte brzinu."
+    "message": "YouTube bez ometanja: sakrijte Shorts, preporuke, komentare, AI i pogledane videe. Izvorni zvuk, filtri feeda i H.264."
   },
   "actionTitle": {
     "message": "Otvori postavke YouTubea"

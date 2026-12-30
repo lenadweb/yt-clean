@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean：封鎖 Shorts、影片篩選與播放控制"
+    "message": "YouTube Clean：隱藏 Shorts、推薦、留言與關閉自動配音"
   },
   "appDescription": {
-    "message": "封鎖 Shorts、隱藏推薦，依關鍵字或頻道名稱篩選影片。關閉自動配音和標題翻譯，調整播放速度。"
+    "message": "無干擾 YouTube：隱藏 Shorts、推薦、留言、AI 摘要與已觀看影片。關閉自動配音還原原聲，支援動態篩選與強制 H.264。"
   },
   "actionTitle": {
     "message": "開啟 YouTube 設定"

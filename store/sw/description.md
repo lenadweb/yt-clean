@@ -1,34 +1,35 @@
-YouTube Clean ni kiendelezi cha bure chenye msimbo huria, kizuizi cha Shorts, vichujio vya video na vidhibiti vya uchezaji. Rejesha vichwa na sauti asili, punguza visumbufu na rekebisha kichezaji kwa masomo, mafunzo au video nyingine.
+Rudisha udhibiti kamili wa YouTube kwenye kompyuta yako. YouTube Clean inageuza YouTube kuwa kichezaji cha haraka kisicho na usumbufu — ficha Shorts, mapendekezo, maoni, muhtasari wa AI na video ulizotazama, zima auto-dubbing na vichwa vilivyotafsiriwa kiotomatiki, chuja mipasho kwa neno muhimu au urefu wa video, na lazimisha uchezaji wa H.264 kutoka paneli moja safi ya pembeni ya kivinjari.
 
-Unachoweza kubadilisha:
-- Ficha sehemu za Shorts na chaguo lake kwenye menyu. Viungo vya moja kwa moja bado vinafunguka.
-- Ficha mapendekezo kando ya video, maoni, gumzo la moja kwa moja na kadi za skrini ya mwisho.
-- Ficha video ulizotazama, michanganyiko, orodha za kucheza na video za wanachama wa kituo pekee.
-- Chuja kwa maneno katika kichwa cha video au jina la kituo na kwa muda wa video. Vichujio hivi havitumiki katika matokeo ya utafutaji.
-- Onyesha vichwa asili na uchague njia ya sauti asili badala ya sauti iliyotafsiriwa kiotomatiki, unapopatikana.
-- Tumia vijipicha vidogo na mpangilio ulioshikamana, na uzime hakikisho unapoelekeza kishale.
-- Rekebisha kasi kutoka 0.25x hadi 3x kwenye kurasa za video za kawaida.
-- Ficha vipengee vya menyu ya pembeni au ufungue Usajili badala ya Mwanzo ukiwa umeingia katika akaunti.
+Iwe unataka kusoma bila kuvurugwa na algoriti, kuzuia YouTube isitafsiri sauti ya video kwenda lugha nyingine kiotomatiki, au kupunguza matumizi ya CPU na betri ya kompyuta yako mpakato, YouTube Clean inakupa udhibiti wa kina kwa kila sehemu ya kiolesura cha YouTube.
 
-Kichujio cha maneno, majina ya vituo na muda
-Ongeza maneno kutoka vichwa au majina ya vituo ili kuficha kadi zinazolingana. Weka muda wa chini na wa juu; matangazo ya moja kwa moja na kadi zisizo na muda unaosomeka hubaki kuonekana. Vichujio havitumiki kwenye matokeo ya utafutaji na havizuii akaunti za vituo au viungo vya moja kwa moja.
+FICHA SHORTS NA USUMBUFU
 
-Zima udubishaji wa sauti na tafsiri ya vichwa
-Chagua njia ya sauti asili ikipatikana na urejeshe vichwa asili badala ya tafsiri za kiotomatiki. Chaguo hizi hazitafsiri maudhui wala kuongeza njia za sauti ambazo hazipo.
+• Ondoa YouTube Shorts Kila Mahali: Ficha rafu za Shorts kwenye ukurasa wa Nyumbani, matokeo ya utafutaji, na kwenye vituo, na uondoe Shorts kwenye menyu ya urambazaji. Viungo vya moja kwa moja vya Shorts vinaendelea kufanya kazi unapovihitaji.
+• Safisha Ukurasa wa Kutazama na Mapendekezo: Ficha video zinazopendekezwa pembeni ya kichezaji, maoni, gumzo la moja kwa moja, kadi za mwisho wa skrini, bidhaa na tiketi, vitufe vya vitendo, idadi ya like/dislike, na maelezo ya video.
+• Ficha Msongamano wa AI: Ondoa muhtasari wa AI wa YouTube, paneli za Gemini AI kwenye maelezo, na kitufe cha Ask.
+• Safisha Mipasho na Urambazaji: Ficha Explore, Trending, News, Mixes na Playlists, video za wanachama pekee, hakiki za kiotomatiki unapoweka kielekezi, trela za vituo, mabango, kadi zilizofadhiliwa, na vipengee mahususi vya menyu ya pembeni.
+• Fungua Usajili (Subscriptions) Badala ya Nyumbani: Elekeza ukurasa wa Nyumbani na nembo ya YouTube moja kwa moja kwenye mipasho yako ya Subscriptions ukiwa umeingia — au washa Endless Home Feed ili uendelee kusogeza chini zaidi ya kikomo cha kawaida cha YouTube.
 
-Panga utafutaji, vituo na maelezo
-Ficha muhtasari wa AI kwenye utafutaji, hoja zinazohusiana, kadi za vituo na paneli za taarifa. Ficha mabango na video za utangulizi za vituo, bidhaa na tiketi. Chagua kuonyesha muhtasari wa AI, nakala ya maneno, sura, watu waliotajwa na video zinazohusiana katika maelezo. Maudhui ya mtayarishaji hayabadiliki.
+ZIMA AUTO-DUB YA YOUTUBE NA VICHWA VILIVYOTAFSIRIWA KIOTOMATIKI
 
-Mlisho wenye nafasi ndogo, menyu na usogezaji usioisha
-Punguza vijipicha kwenye Mwanzo, utafutaji na karibu na kichezaji. Ficha arifa, utafutaji kwa sauti, kitufe cha kupakia, Historia au Tazama baadaye. Chaguo la mlisho usioisha hupakia mapendekezo kwenye kichupo cha Zote orodha ikiisha. Ukiingia unaweza kuanzia Usajili.
+• Cheza Sauti Asili: Hurudisha kiotomatiki video zilizodubiwa kwenda kwenye sauti asili ya mtayarishaji (huku bado ikikuruhusu kuchagua wimbo mwingine wa sauti mwenyewe).
+• Onyesha Vichwa Asili vya Video: Hurejesha kichwa asili cha mtayarishaji badala ya kichwa kilichotafsiriwa kiotomatiki na YouTube, kikichukuliwa moja kwa moja kutoka metadata ya umma ya youtube.com bila seva za wahusika wengine.
 
-Kasi, H.264 na kasi ya fremu
-Badilisha kasi kwa kitelezeshi katika hatua za 0.05x. Tumia H.264 kwa kuzuia VP9 na AV1 au zuia mitiririko ya 60 fps; azimio linalopatikana linaweza kupungua. Enhanced Bitrate inahitaji Premium na mtiririko unaofaa. Kuficha swichi ya uchezaji otomatiki hakuzuii video inayofuata kuanza yenyewe.
+VICHUJIO MAIRI VYA MIPASHO NA VIDEO ULIZOTAZAMA
 
-Bofya aikoni ya kiendelezi kufungua paneli ya pembeni. Anza na mpangilio sawia, kisha ubadilishe kila chaguo. Swichi kuu au njia ya mkato ya kibodi huwasha au kuzima usanidi wako. Hufanya kazi kwenye tovuti ya kompyuta katika Chrome.
+• Ficha Video Ulizotazama: Ficha kiotomatiki video ambazo tayari umetazama (kuanzia maendeleo ya 34%) kwenye Nyumbani, Subscriptions, vituo, na mapendekezo.
+• Chuja kwa Maneno Muhimu na Majina ya Vituo: Ficha video ambazo kichwa chake au jina la kituo linalingana na neno au kifungu chochote unachoongeza.
+• Chuja kwa Urefu wa Video: Weka urefu wa chini na/au wa juu wa video ili kuruka klipu fupi sana au ndefu sana. Vichujio vya maneno muhimu na urefu haviathiri matokeo ya utafutaji.
 
-Unaweza pia kuficha kadi zilizofadhiliwa na mabango. Kuruka matangazo kiotomatiki ni chaguo la majaribio na hakuhakikishi uchezaji bila matangazo.
+KASI YA UCHEZAJI, KODEKI (H.264) NA UDHIBITI WA BITRATE
 
-Hakuna malipo au akaunti inayohitajika. Mipangilio huhifadhiwa kwenye kivinjari, bila kufuatilia matumizi kiotomatiki. Ukituma maoni, ujumbe wako na toleo la kiendelezi hutumwa kwa msanidi kupitia PostHog. Historia ya kuvinjari na maelezo ya akaunti hayaambatishwi.
+• Kitelezi Laini cha Kasi ya Uchezaji: Rekebisha kasi ya video za kawaida kutoka 0.25× hadi 3× moja kwa moja ndani ya kichezaji.
+• Lazimisha H.264 na Zuia 60 fps: Zuia VP9 na AV1 ili kulazimisha H.264 inayochakatwa na maunzi (hadi 1080p) na uweke kikomo cha 30 fps — kupunguza mzigo wa CPU, kelele ya feni, na matumizi ya betri kwenye kompyuta mpakato za zamani au nyembamba.
+• Pendelea Enhanced Bitrate na Kuongeza Bandwidth: Pendelea YouTube Premium Enhanced Bitrate na uongeze kipimo cha bandwidth kinachotambuliwa na kichezaji.
 
-Msimbo na msaada: https://github.com/lenadweb/yt-clean
+MIPANGILIO YA AWALI, NJIA ZA MKATO NA FARAGHA
+
+• Mipangilio ya Awali Iliyo Tayari: Anza na usafishaji wa Nyepesi, Uwiano, au Kiwango cha juu — au tengeneza usanidi wako Maalum na urejeshe wakati wowote.
+• Washa/Zima Papo Hapo: Bofya ikoni kwenye upau wa zana kufungua paneli ya pembeni, au bonyeza Ctrl+Shift+Y (Cmd+Shift+Y kwenye Mac) kuwasha au kuzima YouTube Clean.
+• Ushughulikiaji Mwaminifu wa Matangazo: Ficha kadi za mipasho zilizofadhiliwa na mabango ya YouTube. Kipengele cha majaribio cha kuruka matangazo kiotomatiki kinapatikana kama swichi tofauti (baadhi ya matangazo bado yanaweza kucheza).
+• Faragha, Bure na Chanzo Wazi: Mipangilio yote inabaki ndani ya kivinjari chako bila ufuatiliaji wowote. Msimbo wa chanzo na usaidizi: https://github.com/lenadweb/yt-clean

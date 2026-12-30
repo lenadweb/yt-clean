@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts blokavimas, filtrai ir vaizdo valdymas"
+    "message": "YouTube Clean: Slėpkite Shorts, rekomendacijas, komentarus ir dubliavimą"
   },
   "appDescription": {
-    "message": "Blokuokite Shorts, slėpkite rekomendacijas, filtruokite pagal žodį ar kanalą. Išjunkite automatinį dubliavimą ir keiskite greitį."
+    "message": "YouTube be trukdžių: slėpkite Shorts, rekomendacijas, komentarus, DI ir žiūrėtus vaizdo įrašus. Be auto-dubliavimo, filtrai, H.264."
   },
   "actionTitle": {
     "message": "Atidaryti YouTube nustatymus"

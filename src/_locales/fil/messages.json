@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts blocker, mga filter at video control"
+    "message": "YouTube Clean: Itago ang Shorts, Rekomendasyon, Komento at Dub"
   },
   "appDescription": {
-    "message": "I-block ang Shorts, itago ang rekomendasyon at salain ayon sa salita o channel. Patayin ang auto-dubbing at baguhin ang bilis."
+    "message": "YouTube na walang istorbo: itago ang Shorts, rekomendasyon, komento, AI at napanood na. I-off ang auto-dub, i-filter at H.264."
   },
   "actionTitle": {
     "message": "Buksan ang mga setting ng YouTube"

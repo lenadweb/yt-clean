@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: 쇼츠 차단, 피드 필터 및 재생 제어"
+    "message": "YouTube Clean: 쇼츠·추천·댓글 숨기기 & 자동 더빙 끄기"
   },
   "appDescription": {
-    "message": "쇼츠와 추천을 숨기고 키워드나 채널 이름으로 동영상을 필터링하세요. 자동 더빙을 끄고 재생 속도를 조절할 수 있습니다."
+    "message": "방해 없는 YouTube: 쇼츠, 추천, 댓글, AI 요약, 시청한 동영상 숨기기. 자동 더빙 끄기, 피드 필터링, H.264 강제 재생을 지원합니다."
   },
   "actionTitle": {
     "message": "YouTube 설정 열기"

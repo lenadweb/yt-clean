@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shortsi blokeerija, voofiltrid ja video juhtimine"
+    "message": "YouTube Clean: Peida Shorts, soovitused, kommentaarid ja dublaaž"
   },
   "appDescription": {
-    "message": "Blokeeri Shorts, peida soovitused ja filtreeri sõna või kanali järgi. Lülita automaatne dublaaž välja ja muuda videokiirust."
+    "message": "Segajateta YouTube: peida Shorts, soovitused, kommentaarid, AI ja vaadatud videod. Peata auto-dublaaž, filtreeri ja sunni H.264."
   },
   "actionTitle": {
     "message": "Ava YouTube'i seaded"

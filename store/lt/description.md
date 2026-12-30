@@ -1,34 +1,35 @@
-YouTube Clean sujungia Shorts blokavimą, vaizdo filtrus ir atkūrimo valdymą nemokamame atvirojo kodo plėtinyje. Grąžinkite originalius pavadinimus ir garsą, mažinkite trikdžius ir pritaikykite leistuvą pamokoms, instrukcijoms ar kitiems įrašams.
+Susigrąžinkite YouTube kontrolę kompiuteryje. YouTube Clean paverčia YouTube greitu grotuvu be trukdžių — slėpkite Shorts, rekomendacijas, komentarus, DI santraukas ir jau žiūrėtus vaizdo įrašus, išjunkite automatinį dubliavimą bei automatiškai verčiamus pavadinimus, filtruokite srautą pagal raktažodžius ar trukmę ir įjunkite priverstinį H.264 atkūrimą iš vieno tvarkingo naršyklės šoninio skydelio.
 
-Ką galite keisti:
-- Slėpti Shorts skiltis ir meniu punktą. Tiesioginės nuorodos lieka pasiekiamos.
-- Slėpti rekomendacijas šalia vaizdo įrašo, komentarus, tiesioginį pokalbį ir pabaigos ekrano korteles.
-- Slėpti žiūrėtus įrašus, mišinius, grojaraščius ir tik kanalo nariams skirtus įrašus.
-- Filtruoti pagal žodžius įrašo pavadinime ar kanalo varde ir pagal trukmę. Šie filtrai netaikomi paieškos rezultatams.
-- Rodyti originalius pavadinimus ir rinktis originalų garso takelį vietoje automatinio dubliavimo, kai jis pasiekiamas.
-- Naudoti mažesnes miniatiūras ir kompaktišką išdėstymą, išjungti peržiūras užvedus žymeklį.
-- Keisti greitį nuo 0.25x iki 3x įprastų vaizdo įrašų puslapiuose.
-- Slėpti šoninio meniu punktus arba prisijungus atverti Prenumeratas vietoje pradžios puslapio.
+Nesvarbu, ar norite mokytis be algoritminių blaškymų, sustabdyti automatinį YouTube vaizdo įrašų dubliavimą į kitą kalbą, ar sumažinti nešiojamojo kompiuterio procesoriaus apkrovą ir baterijos eikvojimą, YouTube Clean suteikia tikslią kiekvienos YouTube sąsajos dalies kontrolę.
 
-Raktažodžių, kanalų vardų ir trukmės filtras
-Pridėkite žodžius iš pavadinimų ar kanalų vardų atitinkamoms kortelėms slėpti. Nustatykite mažiausią ir didžiausią trukmę; tiesioginės transliacijos ir kortelės be nuskaitomos trukmės lieka matomos. Žodžių ir trukmės filtrai netaikomi paieškos rezultatams, neblokuoja kanalų paskyrų ar tiesioginių nuorodų.
+SLĖPKITE SHORTS IR TRUKDŽIUS
 
-Automatinio dubliavimo ir pavadinimų vertimo išjungimas
-Pasirinkite originalų garso takelį, kai jis pasiekiamas, ir grąžinkite originalius pavadinimus vietoje automatinių vertimų. Parinktys neverčia turinio ir neprideda trūkstamų garso takelių.
+• Pašalinkite YouTube Shorts visur: Slėpkite Shorts juostas pagrindiniame puslapyje, paieškos rezultatuose bei kanaluose ir pašalinkite Shorts iš naršymo meniu. Tiesioginės nuorodos į Shorts vis tiek veikia, kai jų prireikia.
+• Švarus peržiūros puslapis ir rekomendacijos: Slėpkite rekomenduojamus vaizdo įrašus šalia grotuvo, komentarus, tiesioginį pokalbį, pabaigos ekrano korteles, atributiką ir bilietus, veiksmų mygtukus, patinka/nepatinka skaitiklius bei vaizdo įrašų aprašymus.
+• Slėpkite DI perteklių: Pašalinkite YouTube DI (AI) santraukas, Gemini AI skydelius aprašymuose ir mygtuką Klausti (Ask).
+• Švarūs srautai ir navigacija: Slėpkite Naršyti, Populiarūs, Naujienos, Miksai ir grojaraščiai, tik nariams skirtus vaizdo įrašus, automatinę peržiūrą užvedus pelę, kanalų anonsus, reklamjuostes, remiamas korteles bei atskirus šoninio meniu elementus.
+• Atidarykite Prenumeratas vietoj Pagrindinio: Prisijungus nukreipkite pagrindinį puslapį ir YouTube logotipą tiesiai į Prenumeratų srautą — arba įjunkite Begalinį pagrindinį srautą, kad galėtumėte slinkti toliau už numatytą YouTube ribą.
 
-Paieškos, kanalų ir aprašų tvarkymas
-Slėpkite paieškos DI santraukas, susijusias paieškas, kanalų korteles ir informacinius skydelius. Pašalinkite iš rodinio kanalų reklamjuostes ir anonsus, produktus ir bilietus. Apraše pasirinkite DI santraukos, nuorašo, skyrių, paminėtų žmonių ir susijusių vaizdo įrašų matomumą. Autoriaus turinys lieka nepakeistas.
+SUSTABDYKITE AUTOMATINĮ DUBLIAVIMĄ IR VERSTUS PAVADINIMUS
 
-Kompaktiškas srautas, šoninis meniu ir begalinis slinkimas
-Mažinkite miniatiūras pradžios puslapyje, paieškoje ir šalia leistuvo. Slėpkite pranešimus, paiešką balsu, įkėlimo mygtuką, Istoriją ar Žiūrėti vėliau. Pasirenkamas begalinis pradžios srautas įkelia rekomendacijas kortelėje Viskas pasibaigus sąrašui. Prisijungę galite pradėti nuo Prenumeratų.
+• Leiskite originalų garso takelį: Automatiškai perjungia automatiškai dubliuotus vaizdo įrašus atgal į kūrėjo originalų garso takelį (vis tiek leidžiant rankiniu būdu pasirinkti kitą takelį).
+• Rodykite originalius vaizdo įrašų pavadinimus: Atkuria kūrėjo originalų pavadinimą vietoj automatiškai išversto YouTube pavadinimo, paimdamas jį tiesiogiai iš viešųjų youtube.com metaduomenų be jokių trečiųjų šalių serverių.
 
-Greitis, H.264 ir kadrų dažnis
-Keiskite greitį leistuvo slankikliu 0.05x žingsniais. Priverskite naudoti H.264 blokuodami VP9 ir AV1 arba blokuokite 60 fps srautus; galimos raiškos gali sumažėti. Enhanced Bitrate reikia Premium ir tinkamo srauto. Automatinio atkūrimo jungiklio slėpimas neišjungia automatinio kito įrašo paleidimo.
+IŠMANŪS SRAUTO FILTRAI IR ŽIŪRĖTI VAIZDO ĮRAŠAI
 
-Spustelėkite plėtinio piktogramą, kad atvertumėte šoninį skydelį. Pradėkite nuo subalansuoto rinkinio ir keiskite atskiras parinktis. Pagrindinis jungiklis arba spartusis klavišas įjungia ir išjungia jūsų konfigūraciją. Veikia kompiuteriams skirtoje svetainėje su Chrome.
+• Slėpkite žiūrėtus vaizdo įrašus: Automatiškai slėpkite jau peržiūrėtus vaizdo įrašus (nuo 34 % peržiūros) pagrindiniame puslapyje, Prenumeratose, kanaluose ir rekomendacijose.
+• Filtruokite pagal raktažodžius ir kanalų pavadinimus: Slėpkite vaizdo įrašus, kurių pavadinimas ar kanalo pavadinimas atitinka bet kurį jūsų pridėtą žodį ar frazę.
+• Filtruokite pagal vaizdo įrašo trukmę: Nustatykite minimalią ir (arba) maksimalią trukmę, kad praleistumėte per trumpus ar per ilgus įrašus. Raktažodžių ir trukmės filtrai paieškos rezultatų neliečia.
 
-Taip pat galite slėpti remiamas korteles ir reklamjuostes. Pasirenkamas automatinis reklamų praleidimas yra eksperimentinis ir negarantuoja atkūrimo be reklamų.
+ATKŪRIMO GREITIS, KODEKAS (H.264) IR BITŲ SPARTA
 
-Be mokėjimo ar registracijos. Nuostatos lieka naršyklėje, naudojimas automatiškai nestebimas. Jei siunčiate atsiliepimą, žinutė ir plėtinio versija perduodami kūrėjui per PostHog. Naršymo istorija ir paskyros duomenys nepridedami.
+• Sklandus atkūrimo greičio slankiklis: Reguliuokite įprastų vaizdo įrašų greitį nuo 0,25× iki 3× tiesiai grotuve.
+• Priverstinis H.264 ir 60 fps blokavimas: Blokuokite VP9 ir AV1, kad priverstumėte naudoti aparatūriškai dekoduojamą H.264 (iki 1080p) ir apribotumėte atkūrimą iki 30 fps — taip sumažindami CPU apkrovą, ventiliatoriaus triukšmą ir baterijos sąnaudas senesniuose ar plonuose nešiojamuosiuose kompiuteriuose.
+• Pirmenybė geresnei bitų spartai ir pralaidumo didinimas: Teikite pirmenybę YouTube Premium Enhanced Bitrate ir padidinkite grotuvo aptinkamą pralaidumą.
 
-Kodas ir pagalba: https://github.com/lenadweb/yt-clean
+PARINKTYS, SPARTIEJI KLAVIŠAI IR PRIVATUMAS
+
+• Paruošti profiliai: Pradėkite nuo Lengvo, Subalansuoto arba Maksimalaus valymo — arba susikurkite savo pritaikytą sąranką ir bet kada ją atstatykite.
+• Greitas įjungimas ir išjungimas: Spustelėkite įrankių juostos piktogramą, kad atidarytumėte šoninį skydelį, arba paspauskite Ctrl+Shift+Y (Cmd+Shift+Y „Mac“ kompiuteriuose), kad įjungtumėte arba išjungtumėte YouTube Clean.
+• Sąžiningas reklamų valdymas: Slėpkite remiamas srauto korteles ir YouTube reklamjuostes. Eksperimentinis automatinis reklamų praleidimas pateikiamas kaip atskiras jungiklis (kai kurios reklamos vis tiek gali būti rodomos).
+• Privatu, nemokama ir atvirojo kodo: Visi nustatymai lieka lokaliai jūsų naršyklėje be jokio sekimo. Išeities kodas ir pagalba: https://github.com/lenadweb/yt-clean

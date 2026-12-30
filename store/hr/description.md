@@ -1,34 +1,35 @@
-YouTube Clean spaja blokiranje Shortsa, filtre videozapisa i kontrole reprodukcije u besplatnom proširenju otvorenog koda. Vratite izvorne naslove i zvuk, smanjite ometanja i prilagodite reproduktor za nastavu, vodiče i druge videozapise.
+Preuzmite ponovno kontrolu nad YouTubeom na računalu. YouTube Clean pretvara YouTube u brz preglednik bez ometanja — sakrijte Shorts, preporuke, komentare, AI sažetke i pogledane videozapise, isključite automatsku sinkronizaciju i automatski prijevod naslova, filtrirajte feed po ključnim riječima ili trajanju te prisilite H.264 reprodukciju iz jedne pregledne bočne ploče preglednika.
 
-Što možete promijeniti:
-- Sakriti odjeljke Shorts i stavku izbornika. Izravne poveznice ostaju dostupne.
-- Sakriti preporuke uz videozapis, komentare, chat uživo i kartice završnog zaslona.
-- Sakriti pogledane videozapise, mikseve, popise za reprodukciju i videozapise samo za članove kanala.
-- Filtrirati prema riječima u naslovu ili nazivu kanala i prema trajanju. Ti se filtri ne primjenjuju na rezultate pretraživanja.
-- Prikazati izvorne naslove i odabrati izvorni zvučni zapis umjesto automatske sinkronizacije, kada je dostupan.
-- Koristiti manje minijature, kompaktan raspored i isključiti pretpreglede pri prelasku pokazivačem.
-- Podesiti brzinu od 0.25x do 3x na stranicama običnih videozapisa.
-- Sakriti stavke bočnog izbornika ili nakon prijave otvarati Pretplate umjesto početne stranice.
+Bilo da želite učiti bez algoritamskih preporuka, spriječiti YouTube da automatski sinkronizira videozapise na drugi jezik ili smanjiti opterećenje procesora i potrošnju baterije prijenosnika, YouTube Clean daje vam preciznu kontrolu nad svakim dijelom YouTube sučelja.
 
-Filtar ključnih riječi, kanala i trajanja
-Dodajte riječi iz naslova ili naziva kanala kako biste sakrili podudarne kartice. Postavite najmanje i najveće trajanje; prijenosi uživo i kartice bez čitljivog trajanja ostaju vidljivi. Filtri riječi i trajanja ne vrijede u pretraživanju te ne blokiraju račune kanala ili izravne poveznice.
+SAKRIVANJE SHORTSA I OMETANJA
 
-Isključivanje automatske sinkronizacije i prijevoda naslova
-Odaberite izvorni zvučni zapis kada je dostupan i vratite izvorne naslove umjesto automatskih prijevoda. Opcije ne prevode sadržaj niti dodaju zvučne zapise koji nedostaju.
+• Uklonite YouTube Shorts posvuda: sakrijte police sa Shortsima na početnoj stranici, u rezultatima pretraživanja i na kanalima te uklonite Shorts iz navigacijskog izbornika. Izravne poveznice na Shorts i dalje rade kad god vam zatrebaju.
+• Čista stranica za gledanje i preporuke: sakrijte preporučene videozapise pokraj playera, komentare, chat uživo, završne zaslone, robu i ulaznice, gumbe radnji, brojače sviđanja/nesviđanja i opise videozapisa.
+• Sakrijte AI dodatke: uklonite YouTube AI sažetke, Gemini AI ploče u opisima i gumb Pitaj (Ask).
+• Čisti feedovi i navigacija: sakrijte Istraži, U trendu, Vijesti, Mikseve i popise za reprodukciju, videozapise samo za članove, automatski pretpregled prelaskom miša, najave kanala, banere, sponzorirane kartice i pojedine stavke bočnog izbornika.
+• Otvorite Pretplate umjesto Početne: preusmjerite početnu stranicu i YouTube logotip izravno na feed Pretplata kada ste prijavljeni — ili uključite beskonačni početni feed za listanje izvan zadanog YouTube ograničenja.
 
-Čišćenje pretraživanja, kanala i opisa
-Sakrijte AI sažetke u pretraživanju, povezane upite, kartice kanala i informativne panele. Uklonite iz prikaza bannere i najave kanala, proizvode i ulaznice. U opisu odaberite prikaz AI sažetka, transkripta, poglavlja, spomenutih osoba i povezanih videozapisa. Sadržaj autora ostaje netaknut.
+ISKLJUČITE AUTOMATSKU SINKRONIZACIJU I PRIJEVOD NASLOVA
 
-Kompaktan raspored, bočni izbornik i beskonačno pomicanje
-Smanjite minijature na početnoj stranici, u pretraživanju i uz reproduktor. Sakrijte obavijesti, glasovno pretraživanje, gumb za prijenos, Povijest ili Gledaj kasnije. Neobavezni beskonačni početni feed učitava preporuke na kartici Sve kada popis završi. Nakon prijave možete početi u Pretplatama.
+• Reproduciraj izvorni zvučni zapis: automatski vraća automatski sinkronizirane videozapise na izvorni zvuk autora (dok i dalje možete ručno odabrati drugi zapis).
+• Prikaži izvorne naslove videozapisa: vraća izvorni naslov autora umjesto YouTubeovog automatskog prijevoda, dohvaćen izravno iz javnih metapodataka youtube.com bez poslužitelja trećih strana.
 
-Brzina, H.264 i broj sličica
-Podesite brzinu klizačem u koracima od 0.05x. Nametnite H.264 blokiranjem VP9 i AV1 ili blokirajte tokove od 60 fps; dostupne rezolucije mogu se smanjiti. Enhanced Bitrate zahtijeva Premium i odgovarajući tok. Skrivanje gumba automatske reprodukcije ne isključuje automatsko pokretanje sljedećeg videozapisa.
+PAMETNI FILTRI FEEDA I POGLEDANI VIDEOZAPISI
 
-Kliknite ikonu proširenja za otvaranje bočne ploče. Počnite s uravnoteženom postavkom i prilagodite pojedine opcije. Glavni prekidač i tipkovnički prečac uključuju ili isključuju vašu konfiguraciju. Radi na web-mjestu za računala u Chromeu.
+• Sakrij pogledane videozapise: automatski sakrijte videozapise koje ste već pogledali (od 34% napretka) na početnoj stranici, u Pretplatama, na kanalima i u preporukama.
+• Filtriranje po ključnim riječima i nazivima kanala: sakrijte videozapise čiji naslov ili naziv kanala odgovara riječi ili frazi koju dodate.
+• Filtriranje po trajanju videozapisa: postavite minimalno i/ili maksimalno trajanje kako biste preskočili prekratke ili preduge isječke. Filtri ključnih riječi i trajanja ne utječu na rezultate pretraživanja.
 
-Možete sakriti i sponzorirane kartice i bannere. Neobavezno automatsko preskakanje oglasa eksperimentalno je i ne jamči reprodukciju bez oglasa.
+BRZINA REPRODUKCIJE, KODEK (H.264) I BITRATE
 
-Bez plaćanja i registracije. Postavke ostaju u pregledniku, bez automatskog praćenja korištenja. Ako pošaljete povratnu informaciju, poruka i verzija proširenja šalju se razvojnom programeru putem PostHoga. Povijest pregledavanja i podaci računa ne prilažu se.
+• Glatki klizač brzine reprodukcije: prilagodite brzinu običnih videozapisa od 0.25× do 3× izravno u playeru.
+• Prisili H.264 i blokiraj 60 fps: blokirajte VP9 i AV1 kako biste forsirali hardversko dekodiranje H.264 (do 1080p) i ograničili reprodukciju na 30 fps — smanjujući opterećenje CPU-a, buku ventilatora i trošenje baterije na starijim ili tankim prijenosnicima.
+• Preferiraj poboljšani bitrate i pojačanje propusnosti: dajte prednost YouTube Premium Enhanced Bitrateu i povećajte otkrivenu propusnost playera.
 
-Kod i podrška: https://github.com/lenadweb/yt-clean
+PREDLOŠCI, PREČACI I PRIVATNOST
+
+• Gotovi predlošci: započnite s Laganim, Uravnoteženim ili Maksimalnim čišćenjem — ili složite vlastitu prilagođenu postavu i vratite na zadano u bilo kojem trenutku.
+• Trenutačno uključivanje/isključivanje: kliknite ikonu na alatnoj traci za otvaranje bočne ploče ili pritisnite Ctrl+Shift+Y (Cmd+Shift+Y na Macu) za uključivanje ili isključivanje YouTube Cleana.
+• Pošteno rukovanje oglasima: sakrijte sponzorirane kartice u feedu i YouTube banere. Eksperimentalno automatsko preskakanje oglasa dostupno je kao zasebna opcija (neki se oglasi i dalje mogu prikazivati).
+• Privatno, besplatno i otvorenog koda: sve postavke ostaju lokalno u vašem pregledniku bez praćenja. Izvorni kod i podrška: https://github.com/lenadweb/yt-clean

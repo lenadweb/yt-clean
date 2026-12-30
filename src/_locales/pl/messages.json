@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: blokada Shorts, filtry i sterowanie filmami"
+    "message": "YouTube Clean: ukryj Shorts, polecane, komentarze i autodubbing"
   },
   "appDescription": {
-    "message": "Blokuj Shorts, ukrywaj polecane i filtruj według słów lub kanału. Wyłącz automatyczny dubbing i zmieniaj prędkość filmów."
+    "message": "YouTube bez rozpraszaczy: ukryj Shorts, polecane, komentarze, AI i obejrzane filmy. Oryginalne audio, filtry treści i H.264."
   },
   "actionTitle": {
     "message": "Otwórz ustawienia YouTube"

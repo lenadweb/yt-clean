@@ -1,34 +1,35 @@
-YouTube Clean kết hợp công cụ chặn Shorts, bộ lọc video và điều khiển phát trong tiện ích miễn phí, mã nguồn mở. Khôi phục tiêu đề và âm thanh gốc, giảm nội dung gây xao nhãng và chỉnh trình phát cho bài học, hướng dẫn hoặc video khác.
+Giành lại quyền kiểm soát YouTube trên máy tính. YouTube Clean biến YouTube thành trình phát video nhanh gọn, không xao nhãng — ẩn Shorts, video đề xuất, bình luận, bản tóm tắt AI và video đã xem, tắt lồng tiếng tự động cùng tiêu đề tự động dịch, lọc bảng tin theo từ khóa hoặc thời lượng và ép phát H.264 ngay từ một bảng điều khiển bên gọn gàng trên trình duyệt.
 
-Bạn có thể thay đổi:
-- Ẩn các mục Shorts và lối tắt trong menu. Liên kết trực tiếp vẫn truy cập được.
-- Ẩn video đề xuất bên cạnh video, bình luận, trò chuyện trực tiếp và thẻ màn hình kết thúc.
-- Ẩn video đã xem, bản phối, danh sách phát và video chỉ dành cho hội viên kênh.
-- Lọc theo từ trong tiêu đề hoặc tên kênh và theo thời lượng. Các bộ lọc này không áp dụng cho kết quả tìm kiếm.
-- Hiện tiêu đề gốc và chọn bản âm thanh gốc thay cho lồng tiếng tự động, nếu có.
-- Dùng hình thu nhỏ nhỏ hơn, bố cục gọn và tắt bản xem trước khi di chuột.
-- Chỉnh tốc độ từ 0.25x đến 3x trên trang video thông thường.
-- Ẩn các mục menu bên hoặc mở Kênh đăng ký thay cho Trang chủ khi đã đăng nhập.
+Dù bạn muốn học tập và làm việc mà không bị cuốn vào vòng xoáy thuật toán đề xuất, ngăn YouTube tự động lồng tiếng video sang ngôn ngữ khác, hay giảm tải CPU và tiết kiệm pin cho laptop, YouTube Clean đều mang lại khả năng tùy chỉnh chi tiết cho từng thành phần trên giao diện YouTube.
 
-Lọc theo từ khóa, tên kênh và thời lượng
-Thêm từ trong tiêu đề hoặc tên kênh để ẩn thẻ trùng khớp. Đặt thời lượng tối thiểu và tối đa; video trực tiếp và thẻ không đọc được thời lượng vẫn hiển thị. Bộ lọc từ khóa và thời lượng không áp dụng cho kết quả tìm kiếm, không chặn tài khoản kênh hay liên kết trực tiếp.
+ẨN SHORTS & CÁC YẾU TỐ GÂY XAO NHÃNG
 
-Tắt lồng tiếng tự động và dịch tiêu đề
-Chọn bản âm thanh gốc khi có sẵn và khôi phục tiêu đề gốc thay cho bản dịch tự động. Các tùy chọn này không dịch nội dung hoặc tạo bản âm thanh chưa có.
+• Loại bỏ YouTube Shorts ở mọi nơi: Ẩn kệ Shorts trên Trang chủ, trong kết quả tìm kiếm, trên trang kênh và xóa mục Shorts khỏi thanh điều hướng. Các đường dẫn trực tiếp tới Shorts vẫn hoạt động bình thường bất cứ khi nào bạn cần.
+• Làm sạch trang xem video & Đề xuất: Ẩn danh sách video đề xuất bên cạnh trình phát, mục bình luận, trò chuyện trực tiếp, thẻ màn hình kết thúc, gian hàng & vé sự kiện, nút thao tác, bộ đếm thích/không thích và phần mô tả video.
+• Ẩn các mục AI rườm rà: Loại bỏ bản tóm tắt AI của YouTube, bảng Gemini AI trong phần mô tả và nút Hỏi (Ask).
+• Dọn dẹp bảng tin & Thanh điều hướng: Ẩn Khám phá, Thịnh hành, Tin tức, Danh sách kết hợp & Danh sách phát, video dành riêng cho hội viên, xem trước tự động khi di chuột, video giới thiệu kênh, biểu ngữ quảng bá, thẻ tài trợ và từng mục riêng lẻ trong menu bên.
+• Mở Kênh đăng ký thay cho Trang chủ: Tự động chuyển hướng Trang chủ và logo YouTube thẳng tới bảng tin Kênh đăng ký khi đã đăng nhập — hoặc bật Bảng tin Trang chủ vô tận (Endless Home Feed) để tiếp tục cuộn vượt qua giới hạn tải mặc định của YouTube.
 
-Dọn kết quả tìm kiếm, trang kênh và mô tả
-Ẩn phần tóm tắt AI trong tìm kiếm, truy vấn liên quan, thẻ kênh và bảng thông tin. Ẩn biểu ngữ, đoạn giới thiệu kênh, sản phẩm và vé. Chọn hiển thị tóm tắt AI, bản chép lời, chương, người được nhắc đến và video liên quan trong mô tả. Nội dung của nhà sáng tạo vẫn nguyên vẹn.
+TẮT LỒNG TIẾNG TỰ ĐỘNG & TIÊU ĐỀ TỰ ĐỘNG DỊCH
 
-Bố cục gọn, menu bên và cuộn vô hạn
-Thu nhỏ hình xem trước trên Trang chủ, kết quả tìm kiếm và cạnh trình phát. Ẩn thông báo, tìm kiếm bằng giọng nói, nút tải lên, Nhật ký hoặc Xem sau. Tùy chọn bảng tin vô hạn tải thêm đề xuất trong thẻ Tất cả khi hết danh sách. Sau khi đăng nhập, bạn có thể bắt đầu ở Kênh đăng ký.
+• Phát bản âm thanh gốc: Tự động chuyển các video bị lồng tiếng tự động trở lại bản âm thanh gốc của nhà sáng tạo (trong khi bạn vẫn có thể chọn lại bản âm thanh khác thủ công khi muốn).
+• Hiển thị tiêu đề video gốc: Khôi phục tiêu đề gốc của nhà sáng tạo thay cho tiêu đề bị YouTube tự động dịch, lấy trực tiếp từ siêu dữ liệu công khai trên youtube.com mà không qua máy chủ bên thứ ba.
 
-Tốc độ, H.264 và tốc độ khung hình
-Dùng thanh trượt để chỉnh tốc độ theo bước 0.05x. Buộc dùng H.264 bằng cách chặn VP9 và AV1, hoặc chặn luồng 60 fps; độ phân giải có sẵn có thể giảm. Enhanced Bitrate cần Premium và luồng phù hợp. Ẩn công tắc tự động phát không tắt việc phát video tiếp theo.
+BỘ LỌC BẢNG TIN THÔNG MINH & VIDEO ĐÃ XEM
 
-Nhấp vào biểu tượng tiện ích để mở bảng điều khiển bên. Bắt đầu với cấu hình cân bằng, rồi chỉnh từng tùy chọn. Công tắc chính hoặc phím tắt giúp bật, tắt cấu hình của bạn. Hoạt động trên trang web dành cho máy tính trong Chrome.
+• Ẩn video đã xem: Tự động ẩn những video bạn đã xem (tính từ mức tiến độ 34% trở lên) trên Trang chủ, Kênh đăng ký, trang kênh và danh sách đề xuất.
+• Lọc theo từ khóa & Tên kênh: Ẩn các video có tiêu đề hoặc tên kênh khớp với bất kỳ từ hoặc cụm từ nào bạn thêm vào.
+• Lọc theo thời lượng video: Đặt thời lượng tối thiểu và/hoặc tối đa để bỏ qua những clip quá ngắn hoặc video quá dài. Bộ lọc từ khóa và thời lượng không làm ảnh hưởng đến kết quả tìm kiếm.
 
-Bạn cũng có thể ẩn thẻ được tài trợ và biểu ngữ. Tính năng tự động bỏ qua quảng cáo là tùy chọn thử nghiệm, không đảm bảo phát video hoàn toàn không có quảng cáo.
+TỐC ĐỘ PHÁT, CODEC (H.264) & KIỂM SOÁT BITRATE
 
-Không cần trả phí hay tạo tài khoản. Cài đặt được lưu trong trình duyệt, không tự động theo dõi việc sử dụng. Nếu bạn gửi phản hồi, nội dung tin nhắn và phiên bản tiện ích được gửi đến nhà phát triển qua PostHog. Không đính kèm lịch sử duyệt web hay thông tin tài khoản.
+• Thanh trượt tốc độ phát mượt mà: Điều chỉnh tốc độ phát video thông thường từ 0.25× đến 3× trực tiếp ngay trong trình phát.
+• Ép H.264 & Chặn 60 fps: Chặn VP9 và AV1 để ép phát H.264 giải mã phần cứng (lên đến 1080p) và giới hạn tốc độ khung hình ở 30 fps — giúp giảm tải CPU, tiếng ồn quạt tản nhiệt và hao pin trên laptop đời cũ hoặc máy mỏng nhẹ.
+• Ưu tiên Enhanced Bitrate & Tăng cường băng thông: Ưu tiên chất lượng Enhanced Bitrate của YouTube Premium và tăng băng thông phát hiện bởi trình phát.
 
-Mã nguồn và hỗ trợ: https://github.com/lenadweb/yt-clean
+CẤU HÌNH SẴN, PHÍM TẮT & QUYỀN RIÊNG TƯ
+
+• Cấu hình sẵn tiện lợi: Bắt đầu nhanh với mức dọn dẹp Nhẹ (Light), Cân bằng (Balanced) hoặc Tối đa (Maximum) — hoặc tự tạo thiết lập Tùy chỉnh (Custom) và đặt lại bất cứ lúc nào.
+• Bật/tắt tức thì: Nhấn biểu tượng trên thanh công cụ để mở bảng điều khiển bên, hoặc nhấn Ctrl+Shift+Y (Cmd+Shift+Y trên Mac) để bật hoặc tắt YouTube Clean ngay lập tức.
+• Xử lý quảng cáo minh bạch: Ẩn các thẻ tài trợ trong bảng tin và biểu ngữ của YouTube. Tính năng tự động bỏ qua quảng cáo thử nghiệm được tách thành một công tắc riêng (một số quảng cáo vẫn có thể phát).
+• Riêng tư, Miễn phí & Mã nguồn mở: Mọi cài đặt đều được lưu cục bộ trên trình duyệt của bạn, hoàn toàn không theo dõi. Mã nguồn và hỗ trợ: https://github.com/lenadweb/yt-clean

@@ -1,9 +1,9 @@
 {
   "appName": {
-    "message": "YouTube Clean: Shorts-esto, syötesuodattimet ja videon hallinta"
+    "message": "YouTube Clean: Piilota Shorts, suositukset, kommentit & dubbaus"
   },
   "appDescription": {
-    "message": "Estä Shorts, piilota suositukset ja suodata sanan tai kanavan mukaan. Poista automaattinen dubbaus ja säädä videon nopeutta."
+    "message": "Häiriötön YouTube: piilota Shorts, suositukset, kommentit, AI ja katsotut videot. Estä auto-dubbaus, suodata syötteet ja H.264."
   },
   "actionTitle": {
     "message": "Avaa YouTube-asetukset"

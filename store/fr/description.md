@@ -1,34 +1,35 @@
-YouTube Clean réunit un bloqueur de Shorts, des filtres vidéo et des commandes de lecture dans une extension gratuite et open source. Réduisez les distractions du fil, retrouvez les titres et le son d’origine et adaptez le lecteur aux tutoriels, cours et autres vidéos.
+Reprenez le contrôle de YouTube sur ordinateur. YouTube Clean transforme YouTube en un lecteur rapide et sans distraction : masquez les Shorts, les recommandations, les commentaires, les résumés IA et les vidéos déjà vues, désactivez le doublage automatique et les titres traduits automatiquement, filtrez votre flux par mot-clé ou durée et forcez le codec H.264 depuis un panneau latéral épuré.
 
-Ce que vous pouvez changer :
-- Masquer les sections Shorts et leur entrée dans le menu. Les liens directs restent accessibles.
-- Masquer les recommandations à côté de la vidéo, les commentaires, le chat en direct et les fiches de fin.
-- Masquer les vidéos déjà vues, les mix, les playlists et les vidéos réservées aux membres d’une chaîne.
-- Filtrer par mots dans les titres ou les noms de chaînes, et par durée. Ces filtres ne s’appliquent pas aux résultats de recherche.
-- Afficher les titres originaux et choisir la piste audio originale plutôt que le doublage automatique, si elle est disponible.
-- Réduire les miniatures, adopter une mise en page compacte et désactiver les aperçus au survol.
-- Régler la vitesse de 0.25x à 3x sur les pages de vidéos classiques.
-- Masquer des éléments du menu latéral ou ouvrir les abonnements à la place de l’accueil une fois connecté.
+Que vous souhaitiez étudier sans tomber dans les spirales algorithmiques, empêcher YouTube de doubler automatiquement les vidéos dans une autre langue ou réduire la charge CPU et la consommation de batterie de votre ordinateur portable, YouTube Clean vous offre un contrôle précis sur chaque élément de l'interface YouTube.
 
-Filtre par mots-clés, noms de chaînes et durée
-Ajoutez des mots présents dans les titres ou les noms de chaînes pour masquer les cartes correspondantes. Fixez une durée minimale et maximale. Les directs et les cartes sans durée lisible restent visibles. Les filtres de mots et de durée excluent les résultats de recherche ; ils ne bloquent ni les comptes de chaînes ni les liens directs.
+MASQUER LES SHORTS ET LES DISTRACTIONS
 
-Désactiver le doublage automatique et la traduction des titres
-Choisissez la piste audio originale plutôt que le doublage automatique lorsqu’elle est disponible. Retrouvez les titres originaux à la place des titres traduits automatiquement. Ces options ne traduisent pas les contenus et n’ajoutent aucune piste absente de la vidéo.
+• Supprimer YouTube Shorts partout : Masquez les sections Shorts sur l'accueil, dans les résultats de recherche et sur les chaînes, et retirez Shorts du menu de navigation. Les liens directs vers les Shorts continuent de fonctionner quand vous en avez besoin.
+• Page de lecture et recommandations épurées : Masquez les vidéos recommandées à côté du lecteur, les commentaires, le chat en direct, les fiches d'écran de fin, les produits dérivés et billets, les boutons d'action, les compteurs J'aime/Je n'aime pas et les descriptions vidéo.
+• Masquer le superflu IA : Supprimez les résumés IA de YouTube, les panneaux Gemini IA dans les descriptions et le bouton Demander.
+• Flux et navigation propres : Masquez Explorer, Tendances, Actualités, Mix et playlists, les vidéos réservées aux membres, les aperçus automatiques au survol, les bandes-annonces de chaîne, les bannières, les cartes sponsorisées et chaque élément du menu latéral.
+• Ouvrir Abonnements au lieu de l'accueil : Redirigez la page d'accueil et le logo YouTube directement vers votre flux Abonnements lorsque vous êtes connecté — ou activez le flux d'accueil infini pour continuer à défiler au-delà de la limite par défaut de YouTube.
 
-Nettoyer la recherche, les chaînes et les descriptions
-Masquez les résumés IA dans la recherche, les recherches associées, les cartes de chaînes et les panneaux d’information. Retirez les bannières et bandes-annonces de chaînes, les produits et les billets. Dans la description, choisissez d’afficher ou de masquer le résumé IA, la transcription, les chapitres, les personnes mentionnées et les vidéos associées. Le contenu du créateur reste intact.
+ARRÊTER LE DOUBLAGE AUTOMATIQUE ET LES TITRES TRADUITS
 
-Fil compact, menu latéral et défilement infini
-Réduisez les miniatures sur l’accueil, dans la recherche et près du lecteur. Retirez les notifications, la recherche vocale, le bouton d’importation, l’historique ou À regarder plus tard du menu. Le fil d’accueil infini, facultatif, charge d’autres recommandations dans l’onglet Tous quand la liste se termine. Une fois connecté, vous pouvez démarrer sur les abonnements.
+• Lire la piste audio originale : Bascule automatiquement les vidéos doublées vers la piste audio d'origine du créateur (tout en vous laissant choisir une autre piste manuellement).
+• Afficher les titres originaux : Restaure le titre original du créateur à la place du titre traduit automatiquement par YouTube, récupéré directement depuis les métadonnées publiques de youtube.com sans aucun serveur tiers.
 
-Vitesse de lecture, H.264 et fréquence d’images
-Réglez la vitesse par pas de 0.05x avec le curseur du lecteur. Forcez H.264 en bloquant VP9 et AV1, ou bloquez les flux à 60 fps ; les résolutions disponibles peuvent diminuer. Enhanced Bitrate nécessite Premium et un flux compatible. Masquer le bouton de lecture automatique ne désactive pas le lancement automatique de la vidéo suivante.
+FILTRES INTELLIGENTS ET VIDÉOS DÉJÀ VUES
 
-Cliquez sur l’icône de l’extension pour ouvrir le panneau latéral. Partez du préréglage équilibré, puis ajustez chaque option. Un interrupteur général et un raccourci clavier activent ou désactivent votre configuration. Pour le site sur ordinateur dans Chrome.
+• Masquer les vidéos vues : Masquez automatiquement les vidéos déjà regardées (à partir de 34 % de progression) sur l'accueil, dans les abonnements, sur les chaînes et dans les recommandations.
+• Filtrer par mots-clés et noms de chaîne : Masquez les vidéos dont le titre ou le nom de la chaîne correspond aux mots ou expressions que vous ajoutez.
+• Filtrer par durée de vidéo : Définissez une durée minimale et/ou maximale pour ignorer les vidéos trop courtes ou trop longues. Les filtres de mots-clés et de durée laissent les résultats de recherche intacts.
 
-Vous pouvez aussi masquer les cartes sponsorisées et les bannières. Le saut automatique des publicités est facultatif et expérimental ; il ne garantit pas une lecture sans publicité.
+VITESSE DE LECTURE, CODEC (H.264) ET DÉBIT
 
-Sans paiement ni inscription. Les réglages restent dans le navigateur, sans suivi automatique de l’utilisation. Si vous envoyez un avis, votre message et la version de l’extension sont transmis au développeur via PostHog, sans historique de navigation ni données de compte.
+• Curseur de vitesse fluide : Ajustez la vitesse des vidéos classiques de 0,25× à 3× directement dans le lecteur.
+• Forcer H.264 et bloquer 60 fps : Bloquez VP9 et AV1 pour forcer le décodage matériel H.264 (jusqu'en 1080p) et limiter la lecture à 30 fps — réduisant la charge CPU, le bruit des ventilateurs et la consommation de batterie sur les ordinateurs portables fins ou anciens.
+• Débit amélioré et boost de bande passante : Privilégiez le débit amélioré YouTube Premium (Enhanced Bitrate) et augmentez la bande passante détectée par le lecteur.
 
-Code source et assistance : https://github.com/lenadweb/yt-clean
+PRÉRÉGLAGES, RACCOURCIS ET CONFIDENTIALITÉ
+
+• Préréglages prêts à l'emploi : Choisissez Léger, Équilibré ou Maximum — ou créez votre configuration personnalisée et réinitialisez-la à tout moment.
+• Activation instantanée : Cliquez sur l'icône de la barre d'outils pour ouvrir le panneau latéral, ou appuyez sur Ctrl+Maj+Y (Cmd+Shift+Y sur Mac) pour activer ou désactiver YouTube Clean.
+• Gestion transparente des publicités : Masquez les cartes sponsorisées du flux et les bannières YouTube. Un saut automatique expérimental des publicités est disponible en option séparée (certaines annonces peuvent encore s'afficher).
+• Privé, gratuit et open source : Tous vos paramètres restent stockés localement dans votre navigateur, sans aucun suivi. Code source et assistance : https://github.com/lenadweb/yt-clean

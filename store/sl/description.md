@@ -1,34 +1,35 @@
-YouTube Clean združuje blokado Shorts, filtre videov in nadzor predvajanja v brezplačni odprtokodni razširitvi. Vrnite izvirne naslove in zvok, zmanjšajte motnje in prilagodite predvajalnik za lekcije, navodila in druge videe.
+Prevzemite nazaj nadzor nad YouTubom na računalniku. YouTube Clean spremeni YouTube v hiter predvajalnik brez motenj — skrijte Shorts, priporočila, komentarje, AI povzetke in ogledane videoposnetke, izklopite samodejno sinhronizacijo in samodejno prevedene naslove, filtrirajte vir po ključnih besedah ali trajanju ter vsilite predvajanje H.264 iz ene pregledne stranske plošče brskalnika.
 
-Kaj lahko spremenite:
-- Skrijete razdelke Shorts in postavko menija. Neposredne povezave ostanejo dostopne.
-- Skrijete priporočila ob videu, komentarje, klepet v živo in kartice zaključnega zaslona.
-- Skrijete ogledane videe, mikse, sezname predvajanja in videe samo za člane kanala.
-- Filtrirate po besedah v naslovu ali imenu kanala in po dolžini. Ti filtri ne veljajo za rezultate iskanja.
-- Prikažete izvirne naslove in izberete izvirni zvočni posnetek namesto samodejne sinhronizacije, kadar je na voljo.
-- Uporabite manjše sličice in strnjeno postavitev ter izklopite predoglede ob prehodu s kazalcem.
-- Nastavite hitrost od 0.25x do 3x na straneh običajnih videov.
-- Skrijete postavke stranskega menija ali po prijavi odprete Naročnine namesto domače strani.
+Ne glede na to, ali se želite učiti brez algoritemskih priporočil, preprečiti YouTubu samodejno sinhronizacijo videov v drug jezik ali zmanjšati obremenitev procesorja in porabo baterije prenosnika, vam YouTube Clean omogoča natančen nadzor nad vsakim delom vmesnika YouTube.
 
-Filter ključnih besed, kanalov in dolžine
-Dodajte besede iz naslovov ali imen kanalov, da skrijete ustrezne kartice. Nastavite najmanjšo in največjo dolžino; prenosi v živo in kartice brez berljive dolžine ostanejo vidni. Filtri besed in dolžine ne veljajo v iskanju in ne blokirajo računov kanalov ali neposrednih povezav.
+SKRIVANJE SHORTS IN MOTENJ
 
-Izklop samodejne sinhronizacije in prevoda naslovov
-Izberite izvirni zvočni posnetek, kadar je na voljo, in vrnite izvirne naslove namesto samodejnih prevodov. Možnosti ne prevajajo vsebine niti ne dodajajo manjkajočih zvočnih posnetkov.
+• Odstranite YouTube Shorts povsod: skrijte police Shorts na domači strani, v rezultatih iskanja in na kanalih ter odstranite Shorts iz navigacijskega menija. Neposredne povezave do Shorts še naprej delujejo, kadar jih potrebujete.
+• Čista stran za ogled in priporočila: skrijte priporočene videoposnetke ob predvajalniku, komentarje, klepet v živo, končne zaslone, izdelke in vstopnice, akcijske gumbe, števce všečkov/nevšečkov ter opise videoposnetkov.
+• Skrijte elemente AI: odstranite YouTubove AI povzetke, plošče Gemini AI v opisih in gumb Vprašaj (Ask).
+• Čisti viri in navigacija: skrijte Razišči, V trendu, Novice, Mikse in sezname predvajanja, videoposnetke samo za člane, samodejni predogled ob premiku miške, napovednike kanalov, pasice, sponzorirane kartice in posamezne elemente stranskega menija.
+• Odpri Naročnine namesto Domače strani: preusmerite domačo stran in logotip YouTube neposredno na vir Naročnin, ko ste prijavljeni — ali vklopite neskončni domači vir za drsenje prek privzete omejitve YouTuba.
 
-Čiščenje iskanja, kanalov in opisov
-Skrijte povzetke UI v iskanju, povezane poizvedbe, kartice kanalov in informacijske plošče. Odstranite iz pogleda pasice in napovednike kanalov, izdelke in vstopnice. V opisu izberite prikaz povzetka UI, prepisa, poglavij, omenjenih oseb in povezanih videov. Avtorjeva vsebina ostane nedotaknjena.
+IZKLOP SAMODEJNE SINHRONIZACIJE IN PREVAJANJA NASLOVOV
 
-Strnjen prikaz, stranski meni in neskončno pomikanje
-Zmanjšajte sličice na domači strani, v iskanju in ob predvajalniku. Skrijte obvestila, glasovno iskanje, gumb za nalaganje, Zgodovino ali Ogled pozneje. Izbirni neskončni domači vir nalaga priporočila na zavihku Vse, ko se seznam konča. Po prijavi lahko začnete pri Naročninah.
+• Predvajanje izvirnega zvočnega posnetka: samodejno preklopi samodejno sinhronizirane videoposnetke nazaj na izvirni zvok ustvarjalca (še vedno pa lahko ročno izberete drug posnetek).
+• Prikaz izvirnih naslovov videoposnetkov: obnovi izvirni naslov ustvarjalca namesto samodejno prevedenega naslova YouTube, pridobljenega neposredno iz javnih metapodatkov youtube.com brez strežnikov tretjih oseb.
 
-Hitrost, H.264 in število sličic
-Prilagodite hitrost z drsnikom v korakih 0.05x. Vsilite H.264 z blokiranjem VP9 in AV1 ali blokirajte tokove 60 fps; razpoložljive ločljivosti se lahko zmanjšajo. Enhanced Bitrate zahteva Premium in ustrezen tok. Skrivanje stikala samodejnega predvajanja ne izklopi samodejnega začetka naslednjega videa.
+PAMETNI FILTRI VIRA IN OGLEDANI VIDEOPOSNETKI
 
-Kliknite ikono razširitve, da odprete stransko ploščo. Začnite z uravnoteženo prednastavitvijo in prilagodite posamezne možnosti. Glavno stikalo in bližnjica na tipkovnici vklopita ali izklopita vašo konfiguracijo. Deluje na namiznem spletnem mestu v Chromu.
+• Skrivanje ogledanih videoposnetkov: samodejno skrijte videoposnetke, ki ste si jih že ogledali (od 34 % napredka dalje), na domači strani, v Naročninah, na kanalih in v priporočilih.
+• Filtriranje po ključnih besedah in imenih kanalov: skrijte videoposnetke, katerih naslov ali ime kanala se ujema z dodano besedo ali frazo.
+• Filtriranje po trajanju videa: nastavite najmanjše in/ali največje trajanje videa, da preskočite prekratke ali predolge posnetke. Filtri ključnih besed in trajanja ne vplivajo na rezultate iskanja.
 
-Skrijete lahko tudi sponzorirane kartice in pasice. Izbirno samodejno preskakovanje oglasov je poskusno in ne zagotavlja predvajanja brez oglasov.
+HITROST PREDVAJANJA, KODEK (H.264) IN BITNA HITROST
 
-Brez plačila ali registracije. Nastavitve ostanejo v brskalniku, brez samodejnega spremljanja uporabe. Če pošljete povratne informacije, razvijalec prejme sporočilo in različico razširitve prek PostHoga. Zgodovina brskanja in podatki računa niso priloženi.
+• Gladek drsnik hitrosti predvajanja: prilagodite hitrost običajnih videoposnetkov od 0.25× do 3× neposredno v predvajalniku.
+• Vsili H.264 in blokiraj 60 fps: blokirajte VP9 in AV1 za strojno dekodiranje H.264 (do 1080p) in omejite predvajanje na 30 fps — kar zmanjša obremenitev CPE, hrup ventilatorja in porabo baterije na starejših ali tankih prenosnikih.
+• Prednost izboljšani bitni hitrosti in pospešitev pasovne širine: dajte prednost YouTube Premium Enhanced Bitrate in povečajte zaznano pasovno širino predvajalnika.
 
-Koda in podpora: https://github.com/lenadweb/yt-clean
+PREDNASTAVITVE, BLIŽNJICE IN ZASEBNOST
+
+• Pripravljene prednastavitve: začnite z Lahkim, Uravnoteženim ali Maksimalnim čiščenjem — ali ustvarite svojo nastavitev po meri in jo kadar koli ponastavite.
+• Takojšnji vklop/izklop: kliknite ikono v orodni vrstici, da odprete stransko ploščo, ali pritisnite Ctrl+Shift+Y (Cmd+Shift+Y na Macu) za vklop ali izklop YouTube Clean.
+• Pošteno ravnanje z oglasi: skrijte sponzorirane kartice v viru in pasice YouTube. Eksperimentalno samodejno preskakovanje oglasov je na voljo kot ločeno stikalo (nekateri oglasi se lahko še vedno predvajajo).
+• Zasebno, brezplačno in odprtokodno: vse nastavitve ostanejo lokalno v vašem brskalniku brez sledenja. Izvorna koda in podpora: https://github.com/lenadweb/yt-clean
