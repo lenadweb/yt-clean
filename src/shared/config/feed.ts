@@ -1,5 +1,9 @@
 import { category, feature, section } from 'src/shared/featureConfig/dsl';
-import { GEMINI_ICON_PATH, UrlRegExps } from 'src/shared/const';
+import {
+    GEMINI_ICON_PATH,
+    MEMBERS_ONLY_ICON_PATHS,
+    UrlRegExps,
+} from 'src/shared/const';
 import {
     disableAutoSkipAds,
     enableAutoSkipAds,
@@ -34,6 +38,10 @@ const MEMBERS_ONLY_VIDEO_CONTAINERS = [
 const MEMBERS_ONLY_BADGES = [
     '.badge-style-type-members-only',
     '.yt-badge-shape--membership',
+    '.ytBadgeShapeMembership',
+    ...MEMBERS_ONLY_ICON_PATHS.map(
+        (path) => `.ytBadgeShapeCommerce path[d="${path}"]`
+    ),
 ];
 
 const MEMBERS_ONLY_VIDEO_SELECTOR = `:is(${MEMBERS_ONLY_VIDEO_CONTAINERS.join(

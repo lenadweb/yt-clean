@@ -6,7 +6,11 @@ import {
     getComponentGroups,
 } from 'src/shared/featureConfig';
 import { DEFAULT_STORAGE } from 'src/shared/storage/config';
-import { BASE_ATTR_PREFIX, UrlRegExps } from 'src/shared/const';
+import {
+    BASE_ATTR_PREFIX,
+    MEMBERS_ONLY_ICON_PATHS,
+    UrlRegExps,
+} from 'src/shared/const';
 import { ElementActions } from 'src/shared/types/config';
 
 const storageKeys = new Set(Object.keys(DEFAULT_STORAGE));
@@ -123,6 +127,17 @@ describe('hideMembersOnlyVideos', () => {
         expect(selector).toEqual(
             expect.stringContaining('.yt-badge-shape--membership')
         );
+        expect(selector).toEqual(
+            expect.stringContaining('.ytBadgeShapeMembership')
+        );
+        MEMBERS_ONLY_ICON_PATHS.forEach((path) => {
+            expect(selector).toEqual(
+                expect.stringContaining(
+                    `.ytBadgeShapeCommerce path[d="${path}"]`
+                )
+            );
+        });
+        expect(selector?.match(/:has\(/g)).toHaveLength(1);
         expect(selector).toEqual(
             expect.stringContaining('ytd-rich-item-renderer')
         );
